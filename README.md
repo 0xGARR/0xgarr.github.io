@@ -1,8 +1,8 @@
-# garroura.github.io
+# 0xgarr.github.io
 
 Blog & portfolio de **Mohamed Adem BenHammadi** — cybersécurité et Cyber Threat Intelligence.
 
-👉 https://garroura.github.io
+👉 https://0xgarr.github.io
 
 ## Où modifier quoi ?
 

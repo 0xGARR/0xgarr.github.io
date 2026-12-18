@@ -5,7 +5,7 @@
 title: "Adem BenHammadi"
 tagline: "Cybersécurité · Cyber Threat Intelligence"
 description: "Blog et portfolio de Mohamed Adem BenHammadi : articles sur la cybersécurité, la Cyber Threat Intelligence et le renseignement sur les menaces."
-url: "https://garroura.github.io"
+url: "https://0xgarr.github.io"
 baseurl: ""
 lang: fr
 timezone: Europe/Paris
@@ -23,7 +23,7 @@ author:
   email: "mohamedadem.benhammadi@edu.isetcom.tn"
   linkedin: "https://www.linkedin.com/in/mohamedadembenhammadi/"
   tryhackme: "https://tryhackme.com/p/GARROURA"
-  github: "https://github.com/Garroura"
+  github: "https://github.com/0xGarr"
   photo: ""                              # ex : /assets/img/photo.jpg (dépose ta photo dans assets/img)
   cv: ""                                 # ex : /assets/cv.pdf
 
