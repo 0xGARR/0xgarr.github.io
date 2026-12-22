@@ -17,6 +17,7 @@ Blog & portfolio de **Mohamed Adem BenHammadi** — cybersécurité et Cyber Thr
 | Mes projets (featured: true = accueil)  | `_data/projets.yml`             |
 | Mes distinctions / engagements           | `_data/distinctions.yml`, `_data/engagements.yml` |
 | Les 3 domaines de l'accueil              | `_data/expertise.yml`           |
+| La fiche « TLP:CLEAR » de l'accueil       | `_config.yml` (`brief`)         |
 | Les couleurs                             | `assets/css/style.css` (`:root`)|
 
 ## Publier un nouvel article

@@ -1,51 +1,37 @@
 ---
 layout: default
 ---
-{% assign experiences = site.data.parcours | where: "type", "experience" %}
-<section class="hero band">
-  <div class="container hero-grid">
-    <div>
-      <span class="kicker">Cyber Threat Intelligence · Threat Research</span>
-      <h1>{{ site.author.name }}</h1>
-      <p class="hero-lead">{{ site.hero_intro }}</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="{{ '/articles/' | relative_url }}">Lire les articles</a>
-        <a class="btn btn-ghost" href="{{ '/a-propos/' | relative_url }}">Parcours & contact</a>
-      </div>
-    </div>
-    <aside class="profile-card">
-      <div class="profile-top">
-        {% include avatar.html %}
-        <div>
-          <p class="profile-name">{{ site.author.name }}</p>
-          {% if site.author.location != "" %}<p class="profile-loc">{{ site.author.location }}</p>{% endif %}
-        </div>
-      </div>
-      <ul class="profile-facts">
-        <li><span>Poste</span><span>Analyste CTI (alternance) · Worldline</span></li>
-        <li><span>Formation</span><span>Expert en Cybersécurité · OTERIA Cyber School</span></li>
-        <li><span>Focus</span><span>CTI · Vulnérabilités · CTF</span></li>
-      </ul>
-    </aside>
-  </div>
-  <div class="container">
-    <div class="stats">
-      <div class="stat"><strong>{{ experiences.size }}</strong><span>expériences en cybersécurité</span></div>
-      <div class="stat"><strong>{{ site.data.distinctions.size }}</strong><span>podiums CTF & hackathons</span></div>
-      <div class="stat"><strong>{{ site.data.certifications.size }}</strong><span>certifications</span></div>
-      <div class="stat"><strong>{{ site.posts.size }}</strong><span>article{% if site.posts.size > 1 %}s{% endif %} publié{% if site.posts.size > 1 %}s{% endif %}</span></div>
+{% include hero.html %}
+
+{% if site.tags.size > 0 %}
+<section class="section container">
+  <div class="topics">
+    <span class="kicker">Sujets abordés</span>
+    <div class="topic-list">
+      {% assign tags = site.tags | sort %}
+      {% for t in tags %}<a class="topic" href="{{ '/articles/' | relative_url }}?tag={{ t[0] | uri_escape }}">#{{ t[0] }}</a>{% endfor %}
     </div>
   </div>
 </section>
+{% endif %}
 
 {% if site.posts.size > 0 %}
 {% assign latest = site.posts.first %}
+{% assign now_s = site.time | date: '%s' | plus: 0 %}
+{% assign post_s = latest.date | date: '%s' | plus: 0 %}
+{% assign age = now_s | minus: post_s %}
 <section class="section container">
-  <div class="section-head"><div><span class="kicker">À la une</span><h2>Dernier article</h2></div></div>
+  <div class="section-head">
+    <div><span class="kicker">Publié récemment</span><h2>Dernier article</h2></div>
+    <a class="text-link" href="{{ '/articles/' | relative_url }}">Tous les articles</a>
+  </div>
   <a class="featured" href="{{ latest.url | relative_url }}">
     {% include cover.html post=latest %}
     <div>
-      {% if latest.categories.size > 0 %}<div class="chips">{% for c in latest.categories %}<span class="chip">{{ c }}</span>{% endfor %}</div>{% endif %}
+      <div class="chips">
+        {% if age < 2592000 %}<span class="chip chip-new">Nouveau</span>{% endif %}
+        {% for c in latest.categories %}<span class="chip">{{ c }}</span>{% endfor %}
+      </div>
       <h3>{{ latest.title }}</h3>
       <p>{{ latest.description | default: latest.excerpt | strip_html | truncatewords: 45 }}</p>
       <div class="post-meta">
@@ -54,18 +40,20 @@ layout: default
       </div>
     </div>
   </a>
-</section>
-{% endif %}
 
-{% if site.posts.size > 1 %}
-<section class="section container">
-  <div class="section-head">
-    <div><span class="kicker">Blog</span><h2>Articles récents</h2></div>
-    <a class="text-link" href="{{ '/articles/' | relative_url }}">Tous les articles</a>
-  </div>
-  <div class="card-grid">
-    {% for post in site.posts offset: 1 limit: 3 %}{% include post-card.html post=post %}{% endfor %}
-  </div>
+  {% if site.posts.size > 1 %}
+  <ul class="compact-list">
+    {% for post in site.posts offset: 1 limit: 4 %}
+    <li>
+      <a href="{{ post.url | relative_url }}">
+        <time datetime="{{ post.date | date_to_xmlschema }}">{% include date-fr.html date=post.date %}</time>
+        <span class="compact-title">{{ post.title }}</span>
+        <span class="compact-cat">{{ post.categories | last }}</span>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+  {% endif %}
 </section>
 {% endif %}
 

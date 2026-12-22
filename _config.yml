@@ -42,3 +42,14 @@ exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
+
+# Fiche "TLP:CLEAR" affichée à droite sur l'accueil
+brief:
+  - label: Poste
+    value: "Analyste CTI (alternance) · Worldline"
+  - label: Secteur
+    value: "Services financiers"
+  - label: Formation
+    value: "Expert en Cybersécurité · OTERIA Cyber School"
+  - label: Focus
+    value: "CTI · Vulnérabilités · CTF"

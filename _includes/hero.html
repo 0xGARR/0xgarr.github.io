@@ -1,0 +1,37 @@
+<section class="hero band">
+  <div class="container hero-grid">
+    <div>
+      <span class="kicker">Cyber Threat Intelligence · Threat Research</span>
+      <h1>{{ site.author.name }}</h1>
+      <p class="hero-lead">{{ site.hero_intro }}</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="{{ '/articles/' | relative_url }}">Lire les articles</a>
+        <a class="btn btn-ghost" href="{{ '/a-propos/' | relative_url }}">Parcours & contact</a>
+      </div>
+      <div class="hero-social">
+        {% if site.author.linkedin != "" %}<a href="{{ site.author.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>{% endif %}
+        {% if site.author.github != "" %}<a href="{{ site.author.github }}" target="_blank" rel="noopener">GitHub</a>{% endif %}
+        {% if site.author.tryhackme != "" %}<a href="{{ site.author.tryhackme }}" target="_blank" rel="noopener">TryHackMe</a>{% endif %}
+        {% if site.author.email != "" %}<a href="mailto:{{ site.author.email }}">E-mail</a>{% endif %}
+      </div>
+    </div>
+
+    <aside class="brief" aria-label="Fiche de présentation">
+      <div class="brief-head">
+        <span class="tlp">TLP:CLEAR</span>
+        <span class="brief-ref">Fiche analyste</span>
+      </div>
+      <div class="brief-who">
+        {% include avatar.html %}
+        <div>
+          <p class="brief-name">{{ site.author.name }}</p>
+          {% if site.author.location != "" %}<p class="brief-loc">{{ site.author.location }}</p>{% endif %}
+        </div>
+      </div>
+      <dl class="brief-fields">
+        {% for f in site.brief %}<div><dt>{{ f.label }}</dt><dd>{{ f.value }}</dd></div>{% endfor %}
+      </dl>
+      <p class="brief-foot"><span class="pulse" aria-hidden="true"></span>Ouvert aux échanges sur la CTI</p>
+    </aside>
+  </div>
+</section>

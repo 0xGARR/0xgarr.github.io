@@ -1,5 +1,5 @@
 {%- assign p = include.post -%}
-<a class="post-card" href="{{ p.url | relative_url }}">
+<a class="post-card" href="{{ p.url | relative_url }}" data-tags=" {{ p.tags | join: ' ' }} ">
   {% include cover.html post=p %}
   {% if p.categories.size > 0 %}<div class="chips">{% for c in p.categories %}<span class="chip">{{ c }}</span>{% endfor %}</div>{% endif %}
   <h3>{{ p.title }}</h3>
