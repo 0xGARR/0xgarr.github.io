@@ -6,6 +6,6 @@
     <p class="timeline-org">{{ e.org }}</p>
     {% if e.text and e.text != "" %}<p>{{ e.text }}</p>{% endif %}
     {% if e.points %}<ul>{% for pt in e.points %}<li>{{ pt }}</li>{% endfor %}</ul>{% endif %}
-    {% if e.stack %}<p class="stack">{{ e.stack | join: " · " }}</p>{% endif %}
+    {% if e.stack %}<ul class="stack">{% for t in e.stack %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
   </div>
 </li>

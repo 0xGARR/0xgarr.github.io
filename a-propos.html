@@ -21,10 +21,11 @@ Aujourd'hui, je travaille sur la Cyber Threat Intelligence appliquée au **secte
 Curieux et rigoureux, je cherche toujours de nouveaux défis, en particulier dans le domaine de la Cyber Threat Intelligence.
 {% endcapture %}
 
-<section class="about-head container">
+<section class="band">
+ <div class="container about-head">
   {% include avatar.html large=true %}
   <div>
-    <span class="label">À propos</span>
+    <span class="kicker">À propos</span>
     <h1>{{ site.author.name }}</h1>
     <p class="lead">{{ site.author.role }}{% if site.author.location != "" %} · {{ site.author.location }}{% endif %}</p>
     <div class="actions">
@@ -33,6 +34,7 @@ Curieux et rigoureux, je cherche toujours de nouveaux défis, en particulier dan
       <a class="btn btn-ghost" href="#contact">Contact</a>
     </div>
   </div>
+ </div>
 </section>
 
 {% assign experiences = site.data.parcours | where: "type", "experience" %}
@@ -76,7 +78,7 @@ Curieux et rigoureux, je cherche toujours de nouveaux défis, en particulier dan
         {% for g in site.data.competences %}
         <div class="skill-group">
           <h3>{{ g.category }}</h3>
-          <p>{{ g.items | join: " · " }}</p>
+          <ul class="stack">{% for s in g.items %}<li>{{ s }}</li>{% endfor %}</ul>
         </div>
         {% endfor %}
       </div>
@@ -98,7 +100,7 @@ Curieux et rigoureux, je cherche toujours de nouveaux défis, en particulier dan
       <h2>Distinctions</h2>
       <ul class="simple-list">
         {% for a in site.data.distinctions %}
-        <li><span>{{ a.name }}</span><span class="muted">{{ a.rank }}{% if a.year %} · {{ a.year }}{% endif %}</span></li>
+        <li><span>{{ a.name }}{% if a.year %} <span class="muted">· {{ a.year }}</span>{% endif %}</span><span class="rank{% if a.rank == '1er' %} gold{% endif %}">{{ a.rank }}</span></li>
         {% endfor %}
       </ul>
     </section>

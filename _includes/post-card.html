@@ -1,0 +1,11 @@
+{%- assign p = include.post -%}
+<a class="post-card" href="{{ p.url | relative_url }}">
+  {% include cover.html post=p %}
+  {% if p.categories.size > 0 %}<div class="chips">{% for c in p.categories %}<span class="chip">{{ c }}</span>{% endfor %}</div>{% endif %}
+  <h3>{{ p.title }}</h3>
+  <p>{{ p.description | default: p.excerpt | strip_html | truncatewords: 30 }}</p>
+  <div class="post-meta">
+    <time datetime="{{ p.date | date_to_xmlschema }}">{% include date-fr.html date=p.date %}</time>
+    <span class="dot">·</span><span>{% include reading-time.html content=p.content %}</span>
+  </div>
+</a>

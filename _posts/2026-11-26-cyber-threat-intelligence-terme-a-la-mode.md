@@ -4,6 +4,7 @@ title: "Cyber Threat Intelligence : un terme à la mode ou un ancien concept ré
 date: 2026-11-26
 categories: [cybersécurité, CTI]
 tags: [cti, renseignement, threat-intelligence, first]
+cover_text: "Aux origines de la CTI"
 description: "La CTI est-elle une invention récente ? Retour sur une présentation de 2004 à la conférence FIRST et sur la manière dont un concept bien plus ancien que la cybersécurité est devenu un métier à part entière."
 takeaways:
   - "Le renseignement, c'est-à-dire transformer des informations en connaissances utiles à la décision, existe bien avant la cybersécurité."

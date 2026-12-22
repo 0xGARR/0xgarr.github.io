@@ -1,9 +1,10 @@
 ---
 layout: page
 title: Projets
+eyebrow: Portfolio
 intro: "Outils, analyses et projets en Cyber Threat Intelligence, gestion des vulnérabilités et sécurité offensive."
 permalink: /projets/
 ---
-<ul class="project-list">
+<div class="project-grid">
   {% for p in site.data.projets %}{% include project.html project=p %}{% endfor %}
-</ul>
+</div>

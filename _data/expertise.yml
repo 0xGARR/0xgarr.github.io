@@ -1,0 +1,7 @@
+# Les 3 domaines affichés sur l'accueil
+- title: Cyber Threat Intelligence
+  text: "Veille, analyse d'indicateurs de compromission et compréhension des adversaires, appliquées au secteur financier."
+- title: Gestion des vulnérabilités
+  text: "Collecter, corréler et prioriser les vulnérabilités à partir de sources comme NVD, CISA KEV ou Exploit-DB."
+- title: Sécurité offensive & CTF
+  text: "Pentest d'applications Android, certification eJPT, plusieurs podiums en CTF et organisation de compétitions."

@@ -16,6 +16,7 @@ Blog & portfolio de **Mohamed Adem BenHammadi** — cybersécurité et Cyber Thr
 | Mes certifications                       | `_data/certifications.yml`      |
 | Mes projets (featured: true = accueil)  | `_data/projets.yml`             |
 | Mes distinctions / engagements           | `_data/distinctions.yml`, `_data/engagements.yml` |
+| Les 3 domaines de l'accueil              | `_data/expertise.yml`           |
 | Les couleurs                             | `assets/css/style.css` (`:root`)|
 
 ## Publier un nouvel article
@@ -34,6 +35,7 @@ takeaways:            # optionnel : encadré « Points clés »
   - "Premier point clé"
   - "Deuxième point clé"
 image: /assets/img/mon-image.jpg   # optionnel : image de couverture
+cover_text: "Texte court"         # optionnel : texte sur la couverture générée (sans image)
 ---
 
 Le texte de l'article en Markdown…

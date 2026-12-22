@@ -1,0 +1,14 @@
+<section class="cta band">
+  <div class="container cta-inner">
+    <div>
+      <span class="kicker">Contact</span>
+      <h2>Échangeons sur la CTI</h2>
+      <p>Une question sur un article, une opportunité en Cyber Threat Intelligence ou en threat research : n'hésitez pas à me contacter.</p>
+    </div>
+    <div class="actions">
+      {% if site.author.linkedin != "" %}<a class="btn btn-primary" href="{{ site.author.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>{% endif %}
+      {% if site.author.email != "" %}<a class="btn btn-ghost" href="mailto:{{ site.author.email }}">E-mail</a>{% endif %}
+      <a class="btn btn-ghost" href="{{ '/feed.xml' | relative_url }}">Flux RSS</a>
+    </div>
+  </div>
+</section>
