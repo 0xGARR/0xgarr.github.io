@@ -148,7 +148,7 @@ p { margin: 0 0 1em; }
 .brief-who p { margin: 0; }
 .brief-name { font-family: var(--display); font-weight: 700; font-size: 1.08rem; }
 .brief-loc { font-size: .88rem; color: var(--muted); }
-.brief-fields { margin: 0; padding: 8px 22px 4px; }
+.brief-fields { margin: 0; padding: 8px 22px 14px; }
 .brief-fields div { display: grid; grid-template-columns: 96px 1fr; gap: 12px; padding: 11px 0; border-bottom: 1px dashed var(--border); }
 .brief-fields div:last-child { border-bottom: 0; }
 .brief-fields dt { font-family: var(--mono); font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); padding-top: 3px; }
