@@ -2,10 +2,16 @@
 <li class="timeline-item">
   <p class="timeline-period">{{ e.period }}</p>
   <div>
-    <h3>{{ e.title }}</h3>
-    <p class="timeline-org">{{ e.org }}</p>
+    <div class="timeline-head">
+      {% if e.logo %}<img class="org-logo" src="{{ e.logo | relative_url }}" alt="Logo {{ e.org }}" loading="lazy">{% endif %}
+      <div>
+        <h3>{{ e.title }}</h3>
+        <p class="timeline-org">{{ e.org }}</p>
+      </div>
+    </div>
     {% if e.text and e.text != "" %}<p>{{ e.text }}</p>{% endif %}
     {% if e.points %}<ul>{% for pt in e.points %}<li>{{ pt }}</li>{% endfor %}</ul>{% endif %}
     {% if e.stack %}<ul class="stack">{% for t in e.stack %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
+    {% if e.links %}<p class="org-links">{% for l in e.links %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.name }}</a>{% endfor %}</p>{% endif %}
   </div>
 </li>

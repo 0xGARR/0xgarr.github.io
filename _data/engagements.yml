@@ -1,8 +1,18 @@
 # Engagement associatif et activités à côté
+# logo: image dans assets/img/logos/ (optionnel)    links: réseaux sociaux (optionnel)
 - period: "juil. 2026 – aujourd'hui"
-  title: "Communications Manager"
-  org: "OteriHack"
-  text: "Communication de l'association de cybersécurité d'OTERIA."
+  title: "Communications Manager & joueur CTF"
+  org: "OteriHack (association cybersécurité d'OTERIA)"
+  logo: /assets/img/logos/oterihack.jpg
+  links:
+    - name: LinkedIn
+      url: "https://www.linkedin.com/company/91617304/"
+    - name: Instagram
+      url: "https://www.instagram.com/oterihack/"
+  points:
+    - "Gestion des réseaux sociaux de l'association (LinkedIn, Instagram)."
+    - "Rédaction et publication des annonces et de la communication des événements."
+    - "Participation à de nombreuses compétitions CTF avec l'équipe."
 - period: "nov. 2025 – aujourd'hui"
   title: "Rédacteur, puis designer"
   org: "EntropX (magazine cyber)"
