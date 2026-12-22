@@ -12,6 +12,7 @@
     {% if e.text and e.text != "" %}<p>{{ e.text }}</p>{% endif %}
     {% if e.points %}<ul>{% for pt in e.points %}<li>{{ pt }}</li>{% endfor %}</ul>{% endif %}
     {% if e.stack %}<ul class="stack">{% for t in e.stack %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
+    {% if e.page %}<p class="detail-link"><a class="btn btn-primary" href="{{ e.page | relative_url }}">Voir le détail</a></p>{% endif %}
     {% if e.links %}<p class="org-links">{% for l in e.links %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.name }}</a>{% endfor %}</p>{% endif %}
   </div>
 </li>

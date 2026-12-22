@@ -393,3 +393,37 @@ p { margin: 0 0 1em; }
 .org-links { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 12px !important; font-size: .9rem; font-weight: 600; }
 .org-links a::after { content: " ↗"; font-weight: 400; }
 .timeline-head + p, .timeline-head + ul { margin-top: 10px; }
+
+/* ---------- Page « cas » (Engineers Spark) ---------- */
+.case-head { display: flex; gap: 36px; align-items: flex-start; }
+.case-head .breadcrumb { margin-bottom: 18px; }
+.case-logo { width: 120px; height: 120px; border-radius: 16px; object-fit: cover; flex-shrink: 0; box-shadow: 0 0 0 4px rgba(255,255,255,.1); }
+@media (max-width: 640px) { .case-head { flex-direction: column; gap: 20px; } .case-logo { width: 88px; height: 88px; } }
+.org-links.on-dark a { color: #fff !important; }
+.case { padding-top: 64px; }
+.case-section { padding-bottom: 56px; margin-bottom: 56px; border-bottom: 1px solid var(--border); }
+.case-section:last-child { border-bottom: 0; margin-bottom: 0; }
+.case-section > h2 { margin: 10px 0 28px; }
+.event-head { display: flex; align-items: center; gap: 16px; margin-bottom: 14px; }
+.event-head h2 { margin: 6px 0 0; }
+.event-head .org-logo { width: 64px; height: 64px; }
+.event-intro { font-size: 1.12rem; color: var(--text-soft); max-width: 760px; }
+.event-facts { display: flex; flex-wrap: wrap; gap: 16px; margin: 24px 0; }
+.event-facts div { background: var(--navy); color: var(--on-dark-muted); border-radius: var(--radius); padding: 18px 24px; min-width: 220px; }
+.event-facts strong { display: block; font-family: var(--display); font-size: 2.2rem; line-height: 1.1; color: #fff; }
+.event-facts span { font-size: .92rem; }
+.event-points { padding-left: 1.2em; color: var(--text-soft); margin: 0 0 28px; }
+.event-points li + li { margin-top: .35em; }
+.event-points li::marker { color: var(--accent); }
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); grid-auto-rows: 220px; gap: 12px; }
+.gallery a { display: block; overflow: hidden; border-radius: var(--radius); background: var(--bg-soft); }
+.gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s; }
+.gallery a:hover img { transform: scale(1.03); }
+.gallery .wide { grid-column: span 2; }
+.gallery .tall { grid-row: span 2; }
+.gallery-single { grid-template-columns: 1fr; grid-auto-rows: 420px; max-width: 760px; }
+@media (max-width: 720px) {
+  .gallery { grid-template-columns: 1fr 1fr; grid-auto-rows: 160px; }
+  .gallery-single { grid-template-columns: 1fr; grid-auto-rows: 300px; }
+}
+.detail-link { margin-top: 16px !important; }
