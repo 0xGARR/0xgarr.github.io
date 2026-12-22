@@ -1,45 +1,67 @@
 # Ton parcours, du plus récent au plus ancien.
 # type: experience | formation
+# points: liste de ce que tu as fait (optionnel)   stack: outils utilisés (optionnel)
 - period: "sept. 2026 – aujourd'hui"
   type: experience
   title: "Analyste Cyber Threat Intelligence (alternance)"
   org: "Worldline · Tours"
-  text: "Veille sur les menaces, analyse de données et d'indicateurs de compromission, recherche de menaces et suivi du paysage cyber."
-- period: "sept. 2026 – aujourd'hui"
-  type: formation
-  title: "Expert en Cybersécurité (Master)"
-  org: "OTERIA Cyber School"
-  text: "Formation en alternance d'expert en cybersécurité."
+  text: "Cyber Threat Intelligence pour le secteur financier."
+
 - period: "mars – juin 2026"
   type: experience
-  title: "Cyber Security Analyst"
+  title: "Cyber Security Analyst (stage)"
   org: "KEYSTONE Group · Tunis"
-  text: "Développement de Keystone VEM, une plateforme de suivi, d'analyse et de corrélation des vulnérabilités (NVD, CISA KEV, Exploit-DB, flux RSS) : FastAPI, React/TypeScript, Elasticsearch, Redis, Docker Compose."
-- period: "2025 – 2026"
-  type: formation
-  title: "Licence 3 Informatique (double diplomation)"
-  org: "Faculté des Sciences & Techniques, Université de Limoges"
-  text: "Programmation (Java, C++), algorithmique, structures de données et conception logicielle, dans le cadre d'une double diplomation avec l'ISET'COM."
+  text: "Conception et développement de Keystone VEM, une plateforme de suivi, d'analyse et de corrélation des vulnérabilités."
+  points:
+    - "Centralisation de plusieurs sources publiques : NVD, CISA KEV, Exploit-DB et flux RSS."
+    - "Mise en place de la chaîne de collecte, d'enrichissement et de corrélation des vulnérabilités."
+    - "Contribution à la priorisation des vulnérabilités et au suivi du risque."
+    - "Développement de l'API backend (FastAPI) et de l'interface web (React, TypeScript)."
+    - "Stockage et recherche avec Elasticsearch, cache et traitements avec Redis, environnement conteneurisé avec Docker Compose."
+    - "Travail sur l'architecture logicielle et l'intégration des différentes sources de renseignement sur les vulnérabilités."
+  stack: [Python, FastAPI, React, TypeScript, Elasticsearch, Redis, Docker Compose]
+
 - period: "janv. – févr. 2025"
   type: experience
   title: "Stagiaire Vulnerability Operations Center"
   org: "TUDIGISEC · Tunis"
-  text: "Pentest d'applications Android : analyse statique et dynamique, reverse engineering (Jadx), instrumentation (Frida), Burp Suite, ADB et rédaction de rapports de sécurité."
+  text: "Tests d'intrusion d'applications Android."
+  points:
+    - "Analyse statique et dynamique d'APK : décompilation et revue de code."
+    - "Reverse engineering avec Jadx et instrumentation à l'exécution avec Frida."
+    - "Analyse du trafic réseau des applications avec Burp Suite."
+    - "Exploitation de vulnérabilités liées aux intents, au stockage non sécurisé et contournement de la détection root."
+    - "Rédaction de rapports de sécurité détaillés et de recommandations."
+  stack: [Jadx, Frida, Burp Suite, ADB]
+
 - period: "juin – juil. 2024"
   type: experience
   title: "Stagiaire Security Operations Center"
   org: "VERMEG · Tunis"
-  text: "Déploiement et configuration d'OpenCTI (workers, connecteurs) et première expérience concrète des processus de Cyber Threat Intelligence."
-- period: "janv. – févr. 2024"
-  type: experience
-  title: "Stagiaire"
-  org: "Tunisie Telecom · Ariana"
-  text: "Découverte du réseau local d'abonnés, gestion des dérangements et analyse de réseau xDSL."
+  text: "Mise en place d'OpenCTI au sein du SOC."
+  points:
+    - "Déploiement d'OpenCTI et configuration des workers et des connecteurs pour le partage et l'analyse du renseignement sur les menaces."
+    - "Première expérience concrète des processus de Cyber Threat Intelligence."
+  stack: [OpenCTI]
+
+- period: "sept. 2026 – aujourd'hui"
+  type: formation
+  title: "Expert en Cybersécurité (Master, alternance)"
+  org: "OTERIA Cyber School"
+  text: ""
+
+- period: "2025 – 2026"
+  type: formation
+  title: "Licence 3 Informatique (double diplomation)"
+  org: "Faculté des Sciences & Techniques, Université de Limoges"
+  text: "Programmation (Java, C++), algorithmique, structures de données et conception logicielle."
+
 - period: "2023 – 2026"
   type: formation
   title: "Licence STIC, spécialité Sécurité des Réseaux"
   org: "ISET'COM · Tunis"
   text: "Réseaux, systèmes, administration réseau, sécurité des infrastructures et des applications."
+
 - period: "2019 – 2023"
   type: formation
   title: "Baccalauréat Mathématiques"

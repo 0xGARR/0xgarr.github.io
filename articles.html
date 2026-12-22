@@ -1,21 +1,10 @@
 ---
 layout: page
 title: Articles
-eyebrow: Blog
-intro: "Mes réflexions et analyses sur la cybersécurité, la Cyber Threat Intelligence et le renseignement sur les menaces."
+intro: "Analyses et réflexions sur la Cyber Threat Intelligence, le renseignement sur les menaces et la cybersécurité."
 permalink: /articles/
 ---
-{% assign by_year = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
-{% if site.posts.size == 0 %}
-<p class="muted">Aucun article pour le moment.</p>
-{% endif %}
-{% for year in by_year %}
-<section class="year-group">
-  <h2 class="year-title">{{ year.name }} <span class="muted">· {{ year.items.size }} article{% if year.items.size > 1 %}s{% endif %}</span></h2>
-  <div class="grid grid-posts">
-    {% for post in year.items %}
-      {% include post-card.html post=post %}
-    {% endfor %}
-  </div>
-</section>
-{% endfor %}
+{% if site.posts.size == 0 %}<p class="muted">Aucun article pour le moment.</p>{% endif %}
+<ul class="post-list">
+  {% for post in site.posts %}{% include post-row.html post=post %}{% endfor %}
+</ul>

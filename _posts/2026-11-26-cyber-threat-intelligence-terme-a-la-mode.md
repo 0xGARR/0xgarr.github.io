@@ -2,11 +2,15 @@
 layout: post
 title: "Cyber Threat Intelligence : un terme à la mode ou un ancien concept rénové ?"
 date: 2026-11-26
-author: Adem BENHAMMADI
 categories: [cybersécurité, CTI]
 tags: [cti, renseignement, threat-intelligence, first]
+description: "La CTI est-elle une invention récente ? Retour sur une présentation de 2004 à la conférence FIRST et sur la manière dont un concept bien plus ancien que la cybersécurité est devenu un métier à part entière."
+takeaways:
+  - "Le renseignement, c'est-à-dire transformer des informations en connaissances utiles à la décision, existe bien avant la cybersécurité."
+  - "En 2004, à la conférence FIRST de Budapest, Ian Cook présentait déjà l'idée d'une unité d'analyse des cybermenaces en entreprise."
+  - "Le terme *Cyber Threat Intelligence* s'est surtout popularisé au début des années 2010, avant de devenir un métier reconnu."
+  - "La vraie question n'est pas l'âge du terme, mais ce qui transforme une information sur une menace en véritable renseignement."
 ---
-
 Il y a encore beaucoup de personnes qui pensent que travailler dans la cybersécurité, c'est soit faire du monitoring, soit attaquer et tester des systèmes. Pourtant, les métiers et les activités dans ce domaine sont nombreux et très différents.
 
 Parmi ces domaines, on trouve la **Cyber Threat Intelligence (CTI)**, ou le renseignement sur les cybermenaces. Pour certains, le terme peut paraître nouveau. Pour d'autres, c'est un terme à la mode comme l'intelligence artificielle : tout le monde en parle parce que c'est le nouveau sujet incontournable, mais lorsqu'on demande une définition opérationnelle, les réponses peuvent vite devenir floues. On comprend généralement ce que le terme signifie, mais il est moins évident de le définir précisément.

@@ -14,8 +14,8 @@ Blog & portfolio de **Mohamed Adem BenHammadi** — cybersécurité et Cyber Thr
 | Mon parcours                             | `_data/parcours.yml`            |
 | Mes compétences                          | `_data/competences.yml`         |
 | Mes certifications                       | `_data/certifications.yml`      |
-| Mes projets                              | `_data/projets.yml`             |
-| Les cartes « Ce qui m'intéresse »        | `_data/domaines.yml`            |
+| Mes projets (featured: true = accueil)  | `_data/projets.yml`             |
+| Mes distinctions / engagements           | `_data/distinctions.yml`, `_data/engagements.yml` |
 | Les couleurs                             | `assets/css/style.css` (`:root`)|
 
 ## Publier un nouvel article
@@ -29,6 +29,11 @@ title: "Titre de l'article"
 date: 2026-12-01
 categories: [cybersécurité, CTI]
 tags: [cti, osint]
+description: "Une ou deux phrases de résumé : affichées sous le titre et dans la liste des articles."
+takeaways:            # optionnel : encadré « Points clés »
+  - "Premier point clé"
+  - "Deuxième point clé"
+image: /assets/img/mon-image.jpg   # optionnel : image de couverture
 ---
 
 Le texte de l'article en Markdown…

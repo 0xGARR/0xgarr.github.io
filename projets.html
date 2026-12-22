@@ -1,20 +1,9 @@
 ---
 layout: page
 title: Projets
-eyebrow: Portfolio
-intro: "Une sélection de projets, labs, analyses et write-ups sur lesquels j'ai travaillé."
+intro: "Outils, analyses et projets en Cyber Threat Intelligence, gestion des vulnérabilités et sécurité offensive."
 permalink: /projets/
 ---
-<div class="grid grid-projects">
-  {% for p in site.data.projets %}
-  <article class="card project">
-    <div class="project-top">
-      <h3>{{ p.title }}</h3>
-      <span class="badge {% if p.status == 'en cours' %}badge-live{% endif %}">{{ p.status }}</span>
-    </div>
-    <p>{{ p.text }}</p>
-    {% if p.tags %}<div class="tags">{% for t in p.tags %}<span class="tag">{{ t }}</span>{% endfor %}</div>{% endif %}
-    {% if p.url != "" %}<a class="text-link" href="{{ p.url }}" target="_blank" rel="noopener">Voir le projet →</a>{% endif %}
-  </article>
-  {% endfor %}
-</div>
+<ul class="project-list">
+  {% for p in site.data.projets %}{% include project.html project=p %}{% endfor %}
+</ul>

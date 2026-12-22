@@ -1,8 +1,8 @@
 ---
 layout: default
 ---
-<section class="page-hero container">
-  {% if page.eyebrow %}<p class="eyebrow">// {{ page.eyebrow }}</p>{% endif %}
+<section class="page-head container">
+  {% if page.eyebrow %}<span class="label">{{ page.eyebrow }}</span>{% endif %}
   <h1>{{ page.title }}</h1>
   {% if page.intro %}<p class="lead">{{ page.intro }}</p>{% endif %}
 </section>

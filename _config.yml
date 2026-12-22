@@ -11,7 +11,7 @@ lang: fr
 timezone: Europe/Paris
 
 # Phrase d'accroche affichée sur la page d'accueil
-hero_intro: "Analyste Cyber Threat Intelligence en alternance chez Worldline et étudiant à OTERIA Cyber School. Je m'intéresse à la compréhension des adversaires, à la gestion des vulnérabilités et aux CTF. J'écris ici sur ce que j'apprends."
+hero_intro: "Analyste Cyber Threat Intelligence en alternance chez Worldline et étudiant à OTERIA Cyber School. J'écris sur le renseignement sur les menaces, la gestion des vulnérabilités et les CTF."
 
 # ----- Tes informations (laisse vide "" pour masquer un lien) -----
 author:
@@ -27,8 +27,6 @@ author:
   photo: ""                              # ex : /assets/img/photo.jpg (dépose ta photo dans assets/img)
   cv: ""                                 # ex : /assets/cv.pdf
 
-# Centres d'intérêt affichés dans le "terminal" de la page d'accueil
-interests: [CTI, Vuln-Management, OpenCTI, Android-Pentest, CTF]
 
 # ----- Réglages techniques (pas besoin de toucher) -----
 permalink: /articles/:year/:title/

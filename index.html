@@ -1,76 +1,41 @@
 ---
 layout: default
 ---
-<section class="hero container">
-  <div class="hero-text">
-    <p class="eyebrow">// {{ site.tagline }}</p>
-    <h1>Bonjour, je suis <span class="accent">{{ site.author.short_name }}</span>.</h1>
+<section class="intro container">
+  {% include avatar.html large=true %}
+  <div>
+    <h1>{{ site.author.name }}</h1>
     <p class="lead">{{ site.hero_intro }}</p>
-    <div class="hero-actions">
-      <a class="btn btn-primary" href="{{ '/articles/' | relative_url }}">Lire mes articles</a>
-      <a class="btn btn-ghost" href="{{ '/a-propos/' | relative_url }}">Qui suis-je ?</a>
-    </div>
-  </div>
-
-  <div class="terminal" aria-label="Présentation façon terminal">
-    <div class="terminal-bar"><span></span><span></span><span></span><em>adem@cti: ~</em></div>
-    <div class="terminal-body">
-      <p><span class="t-prompt">$</span> whoami</p>
-      <p class="t-out">{{ site.author.name }}</p>
-      <p><span class="t-prompt">$</span> cat role.txt</p>
-      <p class="t-out">{{ site.author.role }}</p>
-      <p><span class="t-prompt">$</span> ls interets/</p>
-      <p class="t-out t-list">{% for i in site.interests %}<span>{{ i }}</span>{% endfor %}</p>
-      <p><span class="t-prompt">$</span> <span class="t-cursor">▋</span></p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{{ '/articles/' | relative_url }}">Lire les articles</a>
+      <a class="btn btn-ghost" href="{{ '/a-propos/' | relative_url }}">Parcours & contact</a>
     </div>
   </div>
 </section>
 
 <section class="section container">
   <div class="section-head">
-    <p class="eyebrow">// Domaines</p>
-    <h2>Ce qui m'intéresse</h2>
-  </div>
-  <div class="grid grid-4">
-    {% for d in site.data.domaines %}
-    <div class="card">
-      <div class="card-icon">{{ d.icon }}</div>
-      <h3>{{ d.title }}</h3>
-      <p>{{ d.text }}</p>
-    </div>
-    {% endfor %}
-  </div>
-</section>
-
-<section class="section container">
-  <div class="section-head section-head-row">
-    <div>
-      <p class="eyebrow">// Blog</p>
-      <h2>Derniers articles</h2>
-    </div>
-    <a class="text-link" href="{{ '/articles/' | relative_url }}">Tous les articles →</a>
+    <h2>Derniers articles</h2>
+    {% if site.posts.size > 5 %}<a class="text-link" href="{{ '/articles/' | relative_url }}">Tous les articles →</a>{% endif %}
   </div>
   {% if site.posts.size > 0 %}
-  <div class="grid grid-posts">
-    {% for post in site.posts limit: 3 %}
-      {% include post-card.html post=post %}
-    {% endfor %}
-  </div>
+  <ul class="post-list">
+    {% for post in site.posts limit: 5 %}{% include post-row.html post=post %}{% endfor %}
+  </ul>
   {% else %}
   <p class="muted">Aucun article pour le moment.</p>
   {% endif %}
 </section>
 
+{% assign featured = site.data.projets | where: "featured", true %}
+{% if featured.size > 0 %}
 <section class="section container">
-  <div class="cta">
-    {% include avatar.html large=true %}
-    <div class="cta-text">
-      <h2>Envie d'en savoir plus ?</h2>
-      <p>Découvre mon parcours, mes compétences et mes projets, ou contacte-moi directement.</p>
-    </div>
-    <div class="cta-actions">
-      <a class="btn btn-primary" href="{{ '/a-propos/' | relative_url }}">À propos de moi</a>
-      <a class="btn btn-ghost" href="{{ '/a-propos/#contact' | relative_url }}">Me contacter</a>
-    </div>
+  <div class="section-head">
+    <h2>Projets</h2>
+    <a class="text-link" href="{{ '/projets/' | relative_url }}">Tous les projets →</a>
   </div>
+  <ul class="project-list">
+    {% for p in featured limit: 3 %}{% include project.html project=p %}{% endfor %}
+  </ul>
 </section>
+{% endif %}

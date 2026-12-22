@@ -1,0 +1,11 @@
+{%- assign e = include.item -%}
+<li class="timeline-item">
+  <p class="timeline-period">{{ e.period }}</p>
+  <div>
+    <h3>{{ e.title }}</h3>
+    <p class="timeline-org">{{ e.org }}</p>
+    {% if e.text and e.text != "" %}<p>{{ e.text }}</p>{% endif %}
+    {% if e.points %}<ul>{% for pt in e.points %}<li>{{ pt }}</li>{% endfor %}</ul>{% endif %}
+    {% if e.stack %}<p class="stack">{{ e.stack | join: " · " }}</p>{% endif %}
+  </div>
+</li>

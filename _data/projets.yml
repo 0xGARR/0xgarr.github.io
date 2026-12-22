@@ -1,26 +1,30 @@
-# Tes projets. status: terminé | en cours
+# Tes projets.
+# category: libellé affiché au-dessus du titre    featured: true = affiché sur l'accueil (3 max)
+# url: lien GitHub / démo (optionnel)              article: lien vers un article du blog (optionnel)
 - title: "Keystone VEM"
-  status: terminé
+  category: Gestion des vulnérabilités
+  featured: true
   text: "Plateforme de suivi, d'analyse et de corrélation des vulnérabilités, réalisée chez KEYSTONE Group. Elle centralise NVD, CISA KEV, Exploit-DB et des flux RSS pour aider à prioriser les vulnérabilités."
-  tags: [FastAPI, React, TypeScript, Elasticsearch, Redis, Docker]
+  tags: [FastAPI, React, TypeScript, Elasticsearch, Redis, Docker Compose]
   url: ""
+  article: ""
 - title: "Déploiement d'OpenCTI"
-  status: terminé
+  category: Cyber Threat Intelligence
+  featured: true
   text: "Mise en place d'une plateforme OpenCTI au SOC de VERMEG : configuration des workers et connecteurs pour le partage et l'analyse du renseignement sur les menaces."
   tags: [OpenCTI, CTI, SOC]
   url: ""
+  article: ""
 - title: "Pentest d'applications Android"
-  status: terminé
+  category: Sécurité offensive
+  featured: true
   text: "Tests d'intrusion mobiles chez TUDIGISEC : décompilation d'APK, instrumentation, failles liées aux intents, stockage non sécurisé et contournement de détection root."
   tags: [Android, Frida, Jadx, Burp Suite]
   url: ""
+  article: ""
 - title: "Compétitions CTF & Attack/Defense"
-  status: terminé
+  category: Communauté
   text: "Organisation de Cybermaze 2024, du congrès Cybersphere VI et de la première compétition Attack/Defense en Tunisie avec Engineers Spark ISET'COM."
-  tags: [CTF, Organisation, Communauté]
+  tags: [CTF, Organisation]
   url: ""
-- title: "Blog CTI"
-  status: en cours
-  text: "Ce site : des articles pour vulgariser la Cyber Threat Intelligence et partager ma veille."
-  tags: [Jekyll, GitHub Pages, Rédaction]
-  url: "https://github.com/0xGarr/0xgarr.github.io"
+  article: ""

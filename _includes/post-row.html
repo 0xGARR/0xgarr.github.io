@@ -1,0 +1,16 @@
+{%- assign p = include.post -%}
+<li class="post-row">
+  <a href="{{ p.url | relative_url }}"{% unless p.image %} class="no-image"{% endunless %}>
+    <div>
+      {% if p.categories.size > 0 %}<div class="cats">{% for c in p.categories %}<span class="label">{{ c }}</span>{% endfor %}</div>{% endif %}
+      <h3>{{ p.title }}</h3>
+      <p>{{ p.description | default: p.excerpt | strip_html | truncatewords: 40 }}</p>
+      <div class="post-meta">
+        <time datetime="{{ p.date | date_to_xmlschema }}">{% include date-fr.html date=p.date %}</time>
+        <span class="dot">·</span>
+        <span>{% include reading-time.html content=p.content %}</span>
+      </div>
+    </div>
+    {% if p.image %}<img src="{{ p.image | relative_url }}" alt="" loading="lazy">{% endif %}
+  </a>
+</li>
