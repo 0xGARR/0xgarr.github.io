@@ -14,13 +14,18 @@
     - "Rédaction et publication des annonces et de la communication des événements."
     - "Participation à de nombreuses compétitions CTF avec l'équipe."
 - period: "nov. 2025 – aujourd'hui"
-  title: "Rédacteur, puis designer"
+  title: "Rédacteur & designer"
   org: "EntropX (magazine cyber)"
-  text: "Rédaction d'articles de fond et de brèves d'actualité cyber, relecture et cohérence éditoriale."
-- period: "nov. 2025 – juil. 2026"
-  title: "Animateur en résidence"
-  org: "Crous de Limoges"
-  text: "Programme d'activités et événements pour les étudiants résidents."
+  logo: /assets/img/logos/entropx.jpg
+  links:
+    - name: LinkedIn
+      url: "https://www.linkedin.com/company/entropxmag/posts/"
+    - name: Lire le magazine
+      url: "https://cutt.ly/entropx_mag"
+  points:
+    - "Rédaction d'articles de fond et de brèves d'actualité cyber."
+    - "Collaboration avec l'équipe éditoriale pour la relecture, les corrections et la cohérence globale du magazine."
+    - "Designer depuis février 2026 : conception de l'affiche (couverture) du magazine et compilation des numéros à partir des articles en LaTeX."
 - period: "2024 – 2025"
   title: "Président"
   org: "Engineers Spark ISET'COM"
