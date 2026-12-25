@@ -89,7 +89,10 @@ Curieux et rigoureux, je cherche toujours de nouveaux défis, en particulier dan
       <ul class="simple-list">
         {% for c in site.data.certifications %}
         <li>
-          <span>{% if c.url != "" %}<a href="{{ c.url }}" target="_blank" rel="noopener">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}{% if c.issuer != "" %} <span class="muted">· {{ c.issuer }}</span>{% endif %}</span>
+          <span>
+            {% if c.url != "" %}<a href="{{ c.url }}" target="_blank" rel="noopener">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}{% if c.issuer != "" %} <span class="muted">· {{ c.issuer }}</span>{% endif %}
+            {% if c.text and c.text != "" %}<span class="cert-text">{{ c.text }}</span>{% endif %}
+          </span>
           <span class="muted">{% if c.status == 'en cours' %}en cours{% else %}{{ c.year }}{% endif %}</span>
         </li>
         {% endfor %}

@@ -440,3 +440,7 @@ p { margin: 0 0 1em; }
 .leadership-facts span { font-size: .88rem; color: var(--muted); }
 @media (max-width: 860px) { .leadership { grid-template-columns: 1fr; gap: 28px; } }
 @media (max-width: 480px) { .leadership-facts { grid-template-columns: 1fr; } }
+
+/* Description sous une certification */
+.cert-text { display: block; margin-top: 4px; font-size: .92rem; color: var(--text-soft); max-width: 620px; }
+.simple-list li { align-items: flex-start; }
