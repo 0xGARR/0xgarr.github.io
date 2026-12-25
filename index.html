@@ -3,6 +3,36 @@ layout: default
 ---
 {% include hero.html %}
 
+{% assign xp = site.data.parcours | where: "type", "experience" %}
+{% assign edu = site.data.parcours | where: "type", "formation" %}
+<section class="section container">
+  <div class="section-head">
+    <div><span class="kicker">Parcours</span><h2>Expérience</h2></div>
+    <a class="text-link" href="{{ '/a-propos/#experience' | relative_url }}">Parcours complet</a>
+  </div>
+  <ol class="path">
+    {% for e in xp %}
+    {% assign current = false %}{% if e.period contains "aujourd" %}{% assign current = true %}{% endif %}
+    <li class="path-item{% if current %} is-current{% endif %}">
+      <div class="path-top">
+        {% if e.logo %}<img class="org-logo" src="{{ e.logo | relative_url }}" alt="Logo {{ e.org }}" loading="lazy">{% endif %}
+        {% if current %}<span class="chip chip-new">En poste</span>{% endif %}
+      </div>
+      <p class="path-period">{{ e.period }}</p>
+      <h3>{{ e.title }}</h3>
+      <p class="path-org">{{ e.org }}</p>
+      {% if e.text and e.text != "" %}<p class="path-text">{{ e.text }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ol>
+  <div class="path-edu">
+    <span class="path-edu-label">Formation</span>
+    {% for f in edu %}{% if f.logo %}
+    <span class="path-edu-item"><img src="{{ f.logo | relative_url }}" alt="Logo {{ f.org }}" loading="lazy">{{ f.org | split: ", " | last }}</span>
+    {% endif %}{% endfor %}
+  </div>
+</section>
+
 {% if site.posts.size > 0 %}
 {% assign latest = site.posts.first %}
 {% assign now_s = site.time | date: '%s' | plus: 0 %}
