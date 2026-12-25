@@ -389,7 +389,7 @@ p { margin: 0 0 1em; }
 /* Logos et liens des organisations (parcours / engagement) */
 .timeline-head { display: flex; align-items: center; gap: 14px; margin-bottom: 4px; }
 .timeline-head .timeline-org { margin-bottom: 0 !important; }
-.org-logo { width: 48px; height: 48px; border-radius: 10px; object-fit: cover; border: 1px solid var(--border); flex-shrink: 0; background: #fff; }
+.org-logo { width: 48px; height: 48px; border-radius: 10px; object-fit: contain; border: 1px solid var(--border); flex-shrink: 0; background: #fff; }
 .org-links { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 12px !important; font-size: .9rem; font-weight: 600; }
 .org-links a::after { content: " ↗"; font-weight: 400; }
 .timeline-head + p, .timeline-head + ul { margin-top: 10px; }

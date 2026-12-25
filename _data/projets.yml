@@ -18,7 +18,7 @@
 - title: "Pentest d'applications Android"
   category: Sécurité offensive
   featured: true
-  text: "Tests d'intrusion mobiles chez TUDIGISEC : décompilation d'APK, instrumentation, failles liées aux intents, stockage non sécurisé et contournement de détection root."
+  text: "Tests d'intrusion mobiles chez TDS by Nomios : décompilation d'APK, instrumentation, failles liées aux intents, stockage non sécurisé et contournement de détection root."
   tags: [Android, Frida, Jadx, Burp Suite]
   url: ""
   article: ""

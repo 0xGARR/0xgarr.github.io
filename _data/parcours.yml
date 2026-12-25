@@ -5,12 +5,20 @@
   type: experience
   title: "Analyste Cyber Threat Intelligence (alternance)"
   org: "Worldline · Tours"
+  logo: /assets/img/logos/worldline.png
+  links:
+    - name: LinkedIn
+      url: "https://www.linkedin.com/company/worldline/"
   text: "Cyber Threat Intelligence pour le secteur financier."
 
 - period: "mars – juin 2026"
   type: experience
   title: "Cyber Security Analyst (stage)"
   org: "KEYSTONE Group · Tunis"
+  logo: /assets/img/logos/keystone.jpg
+  links:
+    - name: LinkedIn
+      url: "https://www.linkedin.com/company/keystone-cybersecurity/posts/"
   text: "Conception et développement de Keystone VEM, une plateforme de suivi, d'analyse et de corrélation des vulnérabilités."
   points:
     - "Centralisation de plusieurs sources publiques : NVD, CISA KEV, Exploit-DB et flux RSS."
@@ -24,7 +32,11 @@
 - period: "janv. – févr. 2025"
   type: experience
   title: "Stagiaire Vulnerability Operations Center"
-  org: "TUDIGISEC · Tunis"
+  org: "TDS by Nomios · Tunis"
+  logo: /assets/img/logos/tds.png
+  links:
+    - name: LinkedIn
+      url: "https://www.linkedin.com/company/tds-gtech/posts/"
   text: "Tests d'intrusion d'applications Android."
   points:
     - "Analyse statique et dynamique d'APK : décompilation et revue de code."
@@ -38,6 +50,10 @@
   type: experience
   title: "Stagiaire Security Operations Center"
   org: "VERMEG · Tunis"
+  logo: /assets/img/logos/vermeg.png
+  links:
+    - name: LinkedIn
+      url: "https://www.linkedin.com/company/vermeg/posts/"
   text: "Mise en place d'OpenCTI au sein du SOC."
   points:
     - "Déploiement d'OpenCTI et configuration des workers et des connecteurs pour le partage et l'analyse du renseignement sur les menaces."
