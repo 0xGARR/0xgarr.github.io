@@ -76,3 +76,17 @@
   text: "Avec mon équipe 0x69, 3e du classement."
   photo: /assets/img/ctf/SparkCTF.jpg
   link: "https://www.linkedin.com/posts/mohamedadembenhammadi_ctf-cybersecurity-share-7165651792410697729-Q99H/"
+- rank: "1er"
+  name: "IoT Security Challenges (CyberCamp)"
+  org: "Securinets INSAT"
+  date: "déc. 2023"
+  text: "Avec mon équipe, 1er des challenges de sécurité IoT."
+  photo: /assets/img/ctf/Iot.jpg
+  link: "https://www.linkedin.com/posts/mohamedadembenhammadi_cybersecurity-iotsecurity-capturetheflag-share-7137166604995313664-OJXg/"
+- rank: "3e"
+  name: "Mini CTF"
+  org: "Engineers Spark ISET'COM"
+  date: "oct. 2023"
+  text: "Premier CTF, premier podium : 3e avec l'équipe H4CK_COM."
+  photo: /assets/img/ctf/Minictf.jpg
+  link: "https://www.linkedin.com/posts/mohamedadembenhammadi_ctf-cybersecurity-learningopportunities-ugcPost-7124883557361016832-an1w/"
