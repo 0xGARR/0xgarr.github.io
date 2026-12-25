@@ -101,11 +101,21 @@ Curieux et rigoureux, je cherche toujours de nouveaux défis, en particulier dan
 
     <section id="distinctions" class="about-section">
       <h2>Distinctions</h2>
-      <ul class="simple-list">
+      <div class="awards">
         {% for a in site.data.distinctions %}
-        <li><span>{{ a.name }}{% if a.year %} <span class="muted">· {{ a.year }}</span>{% endif %}</span><span class="rank{% if a.rank == '1er' %} gold{% endif %}">{{ a.rank }}</span></li>
+        <article class="award{% if a.photo %} has-photo{% endif %}">
+          {% if a.photo %}<a class="award-photo" href="{{ a.photo | relative_url }}" target="_blank"><img src="{{ a.photo | relative_url }}" alt="{{ a.name }}" loading="lazy"></a>{% endif %}
+          <div class="award-body">
+            {% if a.badge %}<span class="rank">{{ a.badge }}</span>
+            {% else %}<span class="rank{% if a.rank == '1er' %} gold{% elsif a.rank == '2e' %} silver{% elsif a.rank == '3e' %} bronze{% endif %}">{% if a.rank == '1er' %}1re{% else %}{{ a.rank }}{% endif %} place</span>{% endif %}
+            <h3>{{ a.name }}</h3>
+            {% if a.org or a.date %}<p class="muted">{% if a.org %}{{ a.org }}{% endif %}{% if a.org and a.date %} · {% endif %}{{ a.date }}</p>{% endif %}
+            {% if a.text %}<p>{{ a.text }}</p>{% endif %}
+            {% if a.link %}<a class="text-link" href="{{ a.link }}" target="_blank" rel="noopener">Voir le post LinkedIn</a>{% endif %}
+          </div>
+        </article>
         {% endfor %}
-      </ul>
+      </div>
     </section>
 
     <section id="engagement" class="about-section">
