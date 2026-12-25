@@ -64,18 +64,27 @@
   type: formation
   title: "Expert en Cybersécurité (Master, alternance)"
   org: "OTERIA Cyber School"
+  logo: /assets/img/logos/oteria.png
+  links:
+    - name: Site web
+      url: "https://www.oteria.fr"
   text: ""
 
 - period: "2025 – 2026"
   type: formation
   title: "Licence 3 Informatique (double diplomation)"
   org: "Faculté des Sciences & Techniques, Université de Limoges"
+  logo: /assets/img/logos/unilim-fst.png
   text: "Programmation (Java, C++), algorithmique, structures de données et conception logicielle."
 
 - period: "2023 – 2026"
   type: formation
   title: "Licence STIC, spécialité Sécurité des Réseaux"
   org: "ISET'COM · Tunis"
+  logo: /assets/img/logos/isetcom.png
+  links:
+    - name: LinkedIn
+      url: "https://www.linkedin.com/school/iset-com/posts/"
   text: "Réseaux, systèmes, administration réseau, sécurité des infrastructures et des applications."
 
 - period: "2019 – 2023"
