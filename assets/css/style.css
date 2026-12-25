@@ -427,3 +427,16 @@ p { margin: 0 0 1em; }
   .gallery-single { grid-template-columns: 1fr; grid-auto-rows: 300px; }
 }
 .detail-link { margin-top: 16px !important; }
+
+/* ---------- Accueil : bloc Leadership ---------- */
+.leadership { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: center; }
+.leadership-photo { display: block; overflow: hidden; border-radius: var(--radius); aspect-ratio: 3 / 2; }
+.leadership-photo img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s; }
+.leadership-photo:hover img { transform: scale(1.03); }
+.leadership h2 { margin: 10px 0 14px; }
+.leadership p { color: var(--text-soft); font-size: 1.05rem; }
+.leadership-facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 24px 0 28px; padding: 20px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.leadership-facts strong { display: block; font-family: var(--display); font-size: 1.9rem; line-height: 1.1; color: var(--accent); }
+.leadership-facts span { font-size: .88rem; color: var(--muted); }
+@media (max-width: 860px) { .leadership { grid-template-columns: 1fr; gap: 28px; } }
+@media (max-width: 480px) { .leadership-facts { grid-template-columns: 1fr; } }
