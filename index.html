@@ -3,18 +3,6 @@ layout: default
 ---
 {% include hero.html %}
 
-{% if site.tags.size > 0 %}
-<section class="section container">
-  <div class="topics">
-    <span class="kicker">Sujets abordés</span>
-    <div class="topic-list">
-      {% assign tags = site.tags | sort %}
-      {% for t in tags %}<a class="topic" href="{{ '/articles/' | relative_url }}?tag={{ t[0] | uri_escape }}">#{{ t[0] }}</a>{% endfor %}
-    </div>
-  </div>
-</section>
-{% endif %}
-
 {% if site.posts.size > 0 %}
 {% assign latest = site.posts.first %}
 {% assign now_s = site.time | date: '%s' | plus: 0 %}
