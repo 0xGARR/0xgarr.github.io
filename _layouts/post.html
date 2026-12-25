@@ -5,13 +5,13 @@ layout: default
   <div class="container">
     <div class="inner">
       <nav class="breadcrumb"><a href="{{ '/' | relative_url }}">Accueil</a> / <a href="{{ '/articles/' | relative_url }}">Articles</a></nav>
-      {% if page.categories.size > 0 %}<div class="chips">{% for c in page.categories %}<span class="chip">{{ c }}</span>{% endfor %}</div>{% endif %}
+      {% if page.categories.size > 0 or page.entropx %}<div class="chips">{% if page.entropx %}<span class="chip chip-mag">EntropX · N°{{ page.entropx.issue }}</span>{% endif %}{% for c in page.categories %}<span class="chip">{{ c }}</span>{% endfor %}</div>{% endif %}
       <h1>{{ page.title }}</h1>
       {% if page.description %}<p class="standfirst">{{ page.description }}</p>{% endif %}
       <div class="post-meta">
         <span>Par {{ site.author.name }}</span>
         <span class="dot">·</span>
-        <time datetime="{{ page.date | date_to_xmlschema }}">{% include date-fr.html date=page.date %}</time>
+        {% if page.entropx %}<span>EntropX N°{{ page.entropx.issue }} · {{ page.entropx.period }}</span>{% else %}<time datetime="{{ page.date | date_to_xmlschema }}">{% include date-fr.html date=page.date %}</time>{% endif %}
         <span class="dot">·</span>
         <span>{% include reading-time.html content=content %}</span>
       </div>
@@ -21,7 +21,17 @@ layout: default
 
 <div class="container post-layout">
   <article>
-    {% if page.image %}<figure class="post-cover"><img src="{{ page.image | relative_url }}" alt="" class="cover"></figure>{% endif %}
+    {% if page.entropx %}
+    {% assign m = page.entropx %}
+    <aside class="mag-box">
+      <a class="mag-box-cover" href="{{ m.url }}" target="_blank" rel="noopener"><img src="{{ page.image | relative_url }}" alt="Couverture du magazine EntropX N°{{ m.issue }}"></a>
+      <div>
+        <span class="kicker">Publié dans EntropX</span>
+        <p>Cet article a d’abord été publié dans <strong>EntropX N°{{ m.issue }}</strong> ({{ m.period }}), dans la rubrique « {{ m.rubrique }} ». EntropX est le magazine de cybersécurité et de cryptographie de la Team Cryptis, à l’Université de Limoges.</p>
+        <a class="btn btn-primary" href="{{ m.url }}" target="_blank" rel="noopener">Lire dans le magazine{% if m.page %} (p. {{ m.page }}){% endif %}</a>
+      </div>
+    </aside>
+    {% elsif page.image %}<figure class="post-cover"><img src="{{ page.image | relative_url }}" alt="" class="cover"></figure>{% endif %}
 
     {% if page.takeaways %}
     <aside class="takeaways">

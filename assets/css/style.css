@@ -475,3 +475,27 @@ p { margin: 0 0 1em; }
 .path-edu-item img { width: 32px; height: 32px; border-radius: 8px; object-fit: contain; border: 1px solid var(--border); background: #fff; }
 @media (max-width: 960px) { .path { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 560px) { .path { grid-template-columns: 1fr; } }
+
+/* ---------- Articles publiés dans EntropX ---------- */
+.chip-mag { background: var(--navy); color: #fff; }
+.band .chip-mag { background: #fff; color: var(--navy); }
+.cover.cover-mag {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 0 8%; color: #fff;
+  background-image:
+    linear-gradient(var(--navy-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--navy-line) 1px, transparent 1px),
+    linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%);
+  background-size: 32px 32px, 32px 32px, auto;
+}
+.cover-mag img { width: auto; height: 84%; object-fit: contain; border-radius: 3px; box-shadow: 0 14px 30px rgba(0,0,0,.5); transform: rotate(3deg); transition: transform .3s; }
+.post-card:hover .cover-mag img, .featured:hover .cover-mag img { transform: rotate(0) scale(1.03); }
+.cover-mag-text { display: flex; flex-direction: column; gap: 4px; }
+.cover-mag-text span { font-family: var(--mono); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--signal); }
+.cover-mag-text strong { font-family: var(--display); font-size: 2.6rem; line-height: 1; }
+.cover-mag-text em { font-style: normal; font-size: .85rem; color: var(--on-dark-muted); }
+.mag-box { display: grid; grid-template-columns: 120px 1fr; gap: 24px; align-items: center; padding: 22px; margin: 0 0 36px; border: 1px solid var(--border); border-left: 4px solid var(--signal); border-radius: var(--radius); background: var(--bg-soft); }
+.mag-box-cover img { width: 120px; border-radius: 4px; box-shadow: 0 8px 20px -8px rgba(15,23,42,.5); }
+.mag-box p { margin: 8px 0 16px; color: var(--text-soft); font-size: .97rem; }
+.prose figure { margin: 1.8em 0; }
+.prose figure img { margin: 0 auto; }
+@media (max-width: 560px) { .mag-box { grid-template-columns: 1fr; } .mag-box-cover img { width: 110px; } }
