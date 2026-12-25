@@ -499,3 +499,6 @@ p { margin: 0 0 1em; }
 .prose figure { margin: 1.8em 0; }
 .prose figure img { margin: 0 auto; }
 @media (max-width: 560px) { .mag-box { grid-template-columns: 1fr; } .mag-box-cover img { width: 110px; } }
+.prose h2 a, .prose h3 a { color: inherit; }
+.prose h2 a::after, .prose h3 a::after { content: " ↗"; font-size: .65em; color: var(--accent); }
+.prose figcaption a { color: inherit; text-decoration: underline; }
