@@ -1,7 +1,8 @@
 # Podiums CTF et hackathons, du plus récent au plus ancien.
-# rank (ou badge pour une participation), name, org, date, text, photo (assets/img/ctf/), link (post LinkedIn)
+# rank (ou badge pour une participation), name, home (true = affiché sur l'accueil, 4 max), org, date, text, photo (assets/img/ctf/), link (post LinkedIn)
 - rank: "2e"
   name: "Hexagone CTF"
+  home: true
   org: "École Hexagone"
   date: "nov. 2026"
   text: "Équipe OteriHack 2 (OteriHack), 2e sur 21 équipes, 30 challenges résolus."
@@ -15,6 +16,7 @@
   link: "https://www.linkedin.com/posts/mohamedadembenhammadi_defhack2026-cybersecurity-cyberdefense-ugcPost-7516797408354418689-4hcd/"
 - rank: "1er"
   name: "CTF d'initiation"
+  home: true
   org: "Team Cryptis, Université de Limoges"
   date: "sept. 2025"
   text: "En solo, 1er du classement avec 2 160 points (2e : 1 285 points)."
@@ -29,6 +31,7 @@
   link: "https://www.linkedin.com/posts/mohamedadembenhammadi_cybersecurity-ctf-ugcPost-7325955265306968064-bm-4/"
 - rank: "1er"
   name: "Darkest Hour CTF (Valentines Edition)"
+  home: true
   org: "Securinets INSAT"
   date: "févr. 2025"
   text: "Avec mon équipe 0x69, 1er du classement."
@@ -36,6 +39,7 @@
   link: "https://www.linkedin.com/posts/mohamedadembenhammadi_ctf-cybersecurity-ugcPost-7297269846768046081-Ssum/"
 - rank: "1er"
   name: "Med Guard 360 : Hack the Cure (hackathon)"
+  home: true
   org: "Securinets SMU × IEEE SMU Student Branch"
   date: "nov. 2024"
   text: "Avec l'équipe 0x69 : conception en 8 h de l'infrastructure réseau sécurisée d'un hôpital."

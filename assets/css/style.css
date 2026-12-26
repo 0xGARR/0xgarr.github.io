@@ -502,3 +502,18 @@ p { margin: 0 0 1em; }
 .prose h2 a, .prose h3 a { color: inherit; }
 .prose h2 a::after, .prose h3 a::after { content: " ↗"; font-size: .65em; color: var(--accent); }
 .prose figcaption a { color: inherit; text-decoration: underline; }
+
+/* ---------- Palmarès (accueil) ---------- */
+.podiums { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.podium { display: flex; flex-direction: column; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: var(--bg); color: var(--text); transition: border-color .2s, transform .2s, box-shadow .2s; }
+.podium:hover { color: var(--text); border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 12px 30px -20px rgba(37,99,235,.7); }
+.podium:hover h3 { color: var(--accent); }
+.podium-photo { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: var(--bg-soft); }
+.podium-photo img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s; }
+.podium:hover .podium-photo img { transform: scale(1.03); }
+.podium-photo .rank { position: absolute; top: 12px; left: 12px; box-shadow: 0 2px 8px rgba(0,0,0,.25); }
+.podium-body { padding: 16px 18px 18px; }
+.podium-body h3 { font-size: 1.02rem; margin: 0 0 6px; transition: color .2s; }
+.podium-body p { margin: 0; font-size: .88rem; color: var(--muted); }
+@media (max-width: 960px) { .podiums { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .podiums { grid-template-columns: 1fr; } }

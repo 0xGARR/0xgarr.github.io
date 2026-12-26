@@ -33,6 +33,30 @@ layout: default
   </div>
 </section>
 
+{% assign top = site.data.distinctions | where: "home", true %}
+{% if top.size > 0 %}
+<section class="section container">
+  <div class="section-head">
+    <div><span class="kicker">Palmarès</span><h2>Podiums en CTF et hackathons</h2></div>
+    <a class="text-link" href="{{ '/a-propos/#distinctions' | relative_url }}">Voir tout le palmarès</a>
+  </div>
+  <div class="podiums">
+    {% for a in top limit: 4 %}
+    <a class="podium" href="{{ a.link }}" target="_blank" rel="noopener">
+      <div class="podium-photo">
+        {% if a.photo %}<img src="{{ a.photo | relative_url }}" alt="{{ a.name }}" loading="lazy">{% endif %}
+        <span class="rank{% if a.rank == '1er' %} gold{% elsif a.rank == '2e' %} silver{% elsif a.rank == '3e' %} bronze{% endif %}">{% if a.rank == '1er' %}1re{% else %}{{ a.rank }}{% endif %} place</span>
+      </div>
+      <div class="podium-body">
+        <h3>{{ a.name }}</h3>
+        <p>{{ a.org }} · {{ a.date }}</p>
+      </div>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
 {% if site.posts.size > 0 %}
 {% assign latest = site.posts.first %}
 {% assign now_s = site.time | date: '%s' | plus: 0 %}
