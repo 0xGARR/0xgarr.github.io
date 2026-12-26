@@ -87,8 +87,11 @@ p { margin: 0 0 1em; }
 .logo:hover { color: #fff; }
 .logo-mark {
   display: grid; place-items: center; width: 34px; height: 34px; border-radius: 7px;
-  background: var(--accent); color: #fff; font-size: .85rem; letter-spacing: 0;
+  background: rgba(20,184,166,.08); border: 1px solid rgba(20,184,166,.55); color: var(--signal);
+  font-family: var(--mono); font-size: .9rem; font-weight: 500; letter-spacing: -.02em;
+  transition: background .2s, border-color .2s;
 }
+.logo:hover .logo-mark { background: rgba(20,184,166,.16); border-color: var(--signal); }
 .site-nav { display: flex; gap: 32px; }
 .site-nav a { color: var(--on-dark-muted); font-size: .95rem; font-weight: 500; padding: 22px 0; border-bottom: 2px solid transparent; }
 .site-nav a:hover { color: #fff; }
