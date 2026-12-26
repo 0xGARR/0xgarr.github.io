@@ -515,3 +515,17 @@ p { margin: 0 0 1em; }
 .podium-body p { margin: 0; font-size: .88rem; color: var(--muted); }
 @media (max-width: 960px) { .podiums { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 560px) { .podiums { grid-template-columns: 1fr; } }
+
+/* ---------- Engagement actuel (accueil) ---------- */
+.engage-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; margin: 56px 0 18px; }
+.engage-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.engage-card { display: flex; gap: 18px; align-items: flex-start; border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; background: var(--bg); }
+.engage-card .org-logo { width: 56px; height: 56px; }
+.engage-period { font-family: var(--mono); font-size: .78rem; color: var(--muted); margin: 0 0 6px; }
+.engage-card h3 { font-size: 1.1rem; margin: 0 0 2px; }
+.engage-org { font-size: .88rem; color: var(--muted); margin: 0 0 8px; }
+.engage-role { font-weight: 600; font-size: .92rem; color: var(--accent); margin: 0 0 8px; }
+.engage-text { font-size: .93rem; color: var(--text-soft); margin: 0 0 12px; }
+.engage-links { display: flex; flex-wrap: wrap; gap: 6px 20px; }
+@media (max-width: 760px) { .engage-cards { grid-template-columns: 1fr; } }
+@media (max-width: 420px) { .engage-card { flex-direction: column; gap: 14px; } }

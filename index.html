@@ -129,6 +129,40 @@ layout: default
       <a class="btn btn-primary" href="{{ '/engagement/engineers-spark/' | relative_url }}">Voir le détail</a>
     </div>
   </div>
+
+  <div class="engage-head">
+    <span class="kicker">Engagement actuel</span>
+    <a class="text-link" href="{{ '/a-propos/#engagement' | relative_url }}">Tout mon engagement</a>
+  </div>
+  <div class="engage-cards">
+    <article class="engage-card">
+      <img class="org-logo" src="{{ '/assets/img/logos/oterihack.jpg' | relative_url }}" alt="Logo OteriHack" loading="lazy">
+      <div>
+        <p class="engage-period">juil. 2026 – aujourd'hui</p>
+        <h3>OteriHack</h3>
+        <p class="engage-org">Association cybersécurité d'OTERIA</p>
+        <p class="engage-role">Communications Manager &amp; joueur CTF</p>
+        <p class="engage-text">Gestion des réseaux sociaux et de la communication des événements, et compétitions CTF avec l'équipe.</p>
+        <div class="engage-links">
+          <a class="text-link" href="https://www.linkedin.com/company/91617304/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </article>
+    <article class="engage-card">
+      <img class="org-logo" src="{{ '/assets/img/logos/entropx.jpg' | relative_url }}" alt="Logo EntropX" loading="lazy">
+      <div>
+        <p class="engage-period">nov. 2025 – aujourd'hui</p>
+        <h3>EntropX</h3>
+        <p class="engage-org">Magazine cyber de la Team Cryptis, Université de Limoges</p>
+        <p class="engage-role">Rédacteur &amp; designer</p>
+        <p class="engage-text">Articles de fond, brèves d'actualité cyber et conception de la couverture du magazine.</p>
+        <div class="engage-links">
+          <a class="text-link" href="{{ '/articles/?tag=entropx' | relative_url }}">Mes articles EntropX</a>
+          <a class="text-link" href="https://cutt.ly/entropx_mag" target="_blank" rel="noopener">Lire le magazine</a>
+        </div>
+      </div>
+    </article>
+  </div>
 </section>
 
 {% assign featured = site.data.projets | where: "featured", true %}
