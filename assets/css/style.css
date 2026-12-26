@@ -83,15 +83,10 @@ p { margin: 0 0 1em; }
 /* ---------- Header ---------- */
 .site-header { position: sticky; top: 0; z-index: 50; background: var(--navy); border-bottom: 1px solid var(--navy-line); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; height: 68px; }
-.logo { display: flex; align-items: center; gap: 12px; color: #fff; font-family: var(--display); font-weight: 700; font-size: 1.1rem; }
+.logo { display: flex; align-items: baseline; color: #fff; font-family: var(--display); font-weight: 700; font-size: 1.3rem; letter-spacing: -.01em; }
 .logo:hover { color: #fff; }
-.logo-mark {
-  display: grid; place-items: center; width: 34px; height: 34px; border-radius: 7px;
-  background: rgba(20,184,166,.08); border: 1px solid rgba(20,184,166,.55); color: var(--signal);
-  font-family: var(--mono); font-size: .9rem; font-weight: 500; letter-spacing: -.02em;
-  transition: background .2s, border-color .2s;
-}
-.logo:hover .logo-mark { background: rgba(20,184,166,.16); border-color: var(--signal); }
+.logo-0x { font-family: var(--mono); font-weight: 500; color: var(--signal); letter-spacing: -.03em; transition: color .2s; }
+.logo:hover .logo-0x { color: #5eead4; }
 .site-nav { display: flex; gap: 32px; }
 .site-nav a { color: var(--on-dark-muted); font-size: .95rem; font-weight: 500; padding: 22px 0; border-bottom: 2px solid transparent; }
 .site-nav a:hover { color: #fff; }
@@ -330,8 +325,8 @@ p { margin: 0 0 1em; }
 /* ---------- Avatar ---------- */
 .avatar { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
 .avatar-lg { width: 128px; height: 128px; }
-.avatar-initials { display: grid; place-items: center; font-family: var(--display); font-weight: 700; font-size: 1.25rem; color: #fff; background: var(--accent); }
-.avatar-lg.avatar-initials { font-size: 2.4rem; }
+.avatar-initials { display: grid; place-items: center; font-family: var(--mono); font-weight: 500; font-size: 1.35rem; letter-spacing: -.03em; color: var(--signal); background: var(--navy); border: 1px solid rgba(20,184,166,.55); }
+.avatar-lg.avatar-initials { font-size: 2.6rem; }
 .band .avatar { box-shadow: 0 0 0 4px rgba(255,255,255,.1); }
 
 /* ---------- À propos ---------- */
