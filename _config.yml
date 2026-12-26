@@ -11,7 +11,7 @@ lang: fr
 timezone: Europe/Paris
 
 # Phrase d'accroche affichée sur la page d'accueil
-hero_intro: "Analyste Cyber Threat Intelligence en alternance chez Worldline et étudiant à OTERIA Cyber School. J'écris sur le renseignement sur les menaces, la gestion des vulnérabilités et les CTF."
+hero_intro: "Analyste Cyber Threat Intelligence en alternance chez Worldline, au service du secteur financier, et étudiant à OTERIA Cyber School. Ancien président d'Engineers Spark ISET'COM et joueur de CTF avec plusieurs podiums en France et en Tunisie, j'écris sur la CTI, les CTF et l'actualité cyber."
 
 # ----- Tes informations (laisse vide "" pour masquer un lien) -----
 author:
