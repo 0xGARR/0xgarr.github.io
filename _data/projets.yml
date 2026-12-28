@@ -1,7 +1,11 @@
 # Tes projets.
 # category: libellé affiché au-dessus du titre    featured: true = affiché sur l'accueil (3 max)
 # url: lien GitHub / démo (optionnel)              article: lien vers un article du blog (optionnel)
+# en: version anglaise (optionnel). Un champ absent du bloc « en: » reste affiché en français.
 - title: "Keystone VEM"
+  en:
+    category: "Vulnerability management"
+    text: "Platform for tracking, analyzing and correlating vulnerabilities, built at KEYSTONE Group. It centralizes NVD, CISA KEV, Exploit-DB and RSS feeds to help prioritize vulnerabilities."
   category: Gestion des vulnérabilités
   featured: true
   text: "Plateforme de suivi, d'analyse et de corrélation des vulnérabilités, réalisée chez KEYSTONE Group. Elle centralise NVD, CISA KEV, Exploit-DB et des flux RSS pour aider à prioriser les vulnérabilités."
@@ -9,6 +13,10 @@
   url: ""
   article: ""
 - title: "Déploiement d'OpenCTI"
+  en:
+    title: "OpenCTI deployment"
+    category: "Cyber Threat Intelligence"
+    text: "Set up an OpenCTI platform in VERMEG's SOC: configured workers and connectors for sharing and analyzing threat intelligence."
   category: Cyber Threat Intelligence
   featured: true
   text: "Mise en place d'une plateforme OpenCTI au SOC de VERMEG : configuration des workers et connecteurs pour le partage et l'analyse du renseignement sur les menaces."
@@ -16,6 +24,10 @@
   url: ""
   article: ""
 - title: "Pentest d'applications Android"
+  en:
+    title: "Android application pentesting"
+    category: "Offensive security"
+    text: "Mobile penetration testing at TDS by Nomios: APK decompilation, instrumentation, intent-related flaws, insecure storage and root detection bypass."
   category: Sécurité offensive
   featured: true
   text: "Tests d'intrusion mobiles chez TDS by Nomios : décompilation d'APK, instrumentation, failles liées aux intents, stockage non sécurisé et contournement de détection root."
@@ -23,6 +35,10 @@
   url: ""
   article: ""
 - title: "Compétitions CTF & Attack/Defense"
+  en:
+    title: "CTF & Attack/Defense competitions"
+    category: "Community"
+    text: "Organized Cybermaze v4, the Cybersphere Congress VI (6th edition) congress and the first Attack/Defense competition in Tunisia with Engineers Spark ISET'COM."
   category: Communauté
   text: "Organisation de Cybermaze v4, du congrès Cybersphere Congress VI (6e édition) et de la première compétition Attack/Defense en Tunisie avec Engineers Spark ISET'COM."
   tags: [CTF, Organisation]

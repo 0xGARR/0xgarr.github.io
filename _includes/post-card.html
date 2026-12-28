@@ -1,11 +1,12 @@
+{%- include i18n.html -%}
 {%- assign p = include.post -%}
 <a class="post-card" href="{{ p.url | relative_url }}" data-tags=" {{ p.tags | join: ' ' }} ">
   {% include cover.html post=p %}
-  {% if p.categories.size > 0 or p.entropx %}<div class="chips">{% if p.entropx %}<span class="chip chip-mag">EntropX · N°{{ p.entropx.issue }}</span>{% endif %}{% for c in p.categories %}<span class="chip">{{ c }}</span>{% endfor %}</div>{% endif %}
+  {% if p.categories.size > 0 or p.entropx %}<div class="chips">{% if lang == "en" and p.lang != "en" %}<span class="chip chip-lang">{{ t.in_french }}</span>{% endif %}{% if p.entropx %}<span class="chip chip-mag">EntropX · {{ t.issue }}{{ p.entropx.issue }}</span>{% endif %}{% for c in p.categories %}<span class="chip">{{ c }}</span>{% endfor %}</div>{% endif %}
   <h3>{{ p.title }}</h3>
   <p>{{ p.description | default: p.excerpt | strip_html | truncatewords: 30 }}</p>
   <div class="post-meta">
-    {% if p.entropx %}<span>{{ p.entropx.period }}</span>{% else %}<time datetime="{{ p.date | date_to_xmlschema }}">{% include date-fr.html date=p.date %}</time>{% endif %}
+    {% if p.entropx %}<span>{% include tr-date.html d=p.entropx.period %}</span>{% else %}<time datetime="{{ p.date | date_to_xmlschema }}">{% include date.html date=p.date %}</time>{% endif %}
     <span class="dot">·</span><span>{% include reading-time.html content=p.content %}</span>
   </div>
 </a>

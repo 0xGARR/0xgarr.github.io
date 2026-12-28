@@ -1,0 +1,182 @@
+# Textes de l'interface, en français (fr) et en anglais (en).
+# Le contenu (parcours, palmarès, certifications…) se traduit dans chaque fichier de _data,
+# dans le bloc « en: » de chaque élément. Sans bloc « en: », le texte français est affiché.
+
+fr:
+  prefix: ""
+  home_url: /
+  articles_url: /articles/
+  about_url: /a-propos/
+  projects_url: /projets/
+  menu_open: "Ouvrir le menu"
+  email: "E-mail"
+  rss_feed: "Flux RSS"
+  min_read: "min de lecture"
+  issue: "N°"
+  cover_alt: "Couverture EntropX N°"
+  see_details: "Voir le détail"
+  ranks: { "1er": "1re place", "2e": "2e place", "3e": "3e place" }
+  # En-tête de l'accueil et bloc contact
+  read_articles: "Lire les articles"
+  background_contact: "Parcours & contact"
+  brief_aria: "Fiche de présentation"
+  brief_ref: "Fiche analyste"
+  cta_title: "Échangeons sur la CTI"
+  cta_text: "Une question sur un article, une opportunité en Cyber Threat Intelligence ou en threat research : n'hésitez pas à me contacter."
+  # Accueil
+  path_kicker: "Parcours"
+  experience: "Expérience"
+  path_link: "Parcours complet"
+  current: "En poste"
+  education: "Formation"
+  awards_kicker: "Palmarès"
+  awards_title: "Podiums en CTF et hackathons"
+  awards_link: "Voir tout le palmarès"
+  latest_kicker: "Publié récemment"
+  latest_title: "Dernier article"
+  all_articles: "Tous les articles"
+  new: "Nouveau"
+  domains_kicker: "Domaines"
+  domains_title: "Ce sur quoi je travaille"
+  lead_alt: "Discours en tant que président d'Engineers Spark ISET'COM à Cybersphere Congress VI"
+  lead_title: "De membre à président d'Engineers Spark ISET'COM"
+  lead_text: "Élu président du club de cybersécurité de l'ISET'COM en 2024, j'ai organisé Cybersphere Congress VI (6e édition), le congrès national de la cybersécurité, et Cybermaze v4."
+  lead_facts:
+    - { n: "300", l: "participants à Cybersphere Congress VI" }
+    - { n: "1re", l: "compétition Attack/Defense en Tunisie" }
+    - { n: "~100", l: "participants à Cybermaze v4" }
+  engage_kicker: "Engagement actuel"
+  engage_link: "Tout mon engagement"
+  engage_cards:
+    - logo: /assets/img/logos/oterihack.jpg
+      name: "OteriHack"
+      period: "juil. 2026 – aujourd'hui"
+      org: "Association cybersécurité d'OTERIA"
+      role: "Communications Manager &amp; joueur CTF"
+      text: "Gestion des réseaux sociaux et de la communication des événements, et compétitions CTF avec l'équipe."
+      links:
+        - { name: "LinkedIn", url: "https://www.linkedin.com/company/91617304/" }
+    - logo: /assets/img/logos/entropx.jpg
+      name: "EntropX"
+      period: "nov. 2025 – aujourd'hui"
+      org: "Magazine cyber de la Team Cryptis, Université de Limoges"
+      role: "Rédacteur &amp; designer"
+      text: "Articles de fond, brèves d'actualité cyber et conception de la couverture du magazine."
+      links:
+        - { name: "Mes articles EntropX", url: "/articles/?tag=entropx", internal: true }
+        - { name: "Lire le magazine", url: "https://cutt.ly/entropx_mag" }
+  portfolio: "Portfolio"
+  projects: "Projets"
+  all_projects: "Tous les projets"
+  code_demo: "Code / démo"
+  read_article: "Lire l'article"
+  # Page À propos
+  about_kicker: "À propos"
+  cv: "Télécharger mon CV"
+  toc_who: "Qui suis-je ?"
+  skills: "Compétences"
+  certifications: "Certifications"
+  distinctions: "Distinctions"
+  toc_engagement: "Engagement"
+  engagement_title: "Engagement associatif"
+  contact: "Contact"
+  contact_text: "Une question sur un article, une opportunité en CTI ou en threat research, ou simplement envie d'échanger : écrivez-moi."
+  in_progress: "en cours"
+  linkedin_post: "Voir le post LinkedIn"
+  # Page Articles
+  no_articles: "Aucun article pour le moment."
+  all: "Tous"
+  no_result: "Aucun article pour ce sujet."
+
+en:
+  prefix: "/en"
+  home_url: /en/
+  articles_url: /en/articles/
+  about_url: /en/about/
+  projects_url: /en/projects/
+  menu_open: "Open menu"
+  email: "Email"
+  rss_feed: "RSS feed"
+  min_read: "min read"
+  issue: "No. "
+  cover_alt: "EntropX cover, No. "
+  in_french: "In French"
+  see_details: "See details"
+  ranks: { "1er": "1st place", "2e": "2nd place", "3e": "3rd place" }
+  link_names: { "Site web": "Website", "Lire le magazine": "Read the magazine" }
+  hero_intro: "Cyber Threat Intelligence analyst (work-study) at Worldline, serving the financial sector, and student at OTERIA Cyber School. Former president of Engineers Spark ISET'COM and CTF player with several podiums in France and Tunisia, I write about CTI, CTFs and cyber news."
+  role: "CTI Analyst (work-study) @ Worldline · Student @ OTERIA"
+  brief:
+    - label: Role
+      value: "CTI Analyst (work-study) · Worldline"
+    - label: Education
+      value: "Cybersecurity Expert · OTERIA Cyber School"
+    - label: Focus
+      value: "CTI · Vulnerabilities · CTF"
+  read_articles: "Read the articles"
+  background_contact: "Background & contact"
+  brief_aria: "Profile card"
+  brief_ref: "Analyst profile"
+  cta_title: "Let's talk CTI"
+  cta_text: "A question about an article, or an opportunity in Cyber Threat Intelligence or threat research: feel free to reach out."
+  path_kicker: "Background"
+  experience: "Experience"
+  path_link: "Full background"
+  current: "Current"
+  education: "Education"
+  awards_kicker: "Awards"
+  awards_title: "CTF and hackathon podiums"
+  awards_link: "See all awards"
+  latest_kicker: "Recently published"
+  latest_title: "Latest article"
+  all_articles: "All articles"
+  new: "New"
+  domains_kicker: "Focus areas"
+  domains_title: "What I work on"
+  lead_alt: "Speech as president of Engineers Spark ISET'COM at Cybersphere Congress VI"
+  lead_title: "From member to president of Engineers Spark ISET'COM"
+  lead_text: "Elected president of ISET'COM's cybersecurity club in 2024, I organized Cybersphere Congress VI (6th edition), the national cybersecurity congress, and Cybermaze v4."
+  lead_facts:
+    - { n: "300", l: "participants at Cybersphere Congress VI" }
+    - { n: "1st", l: "Attack/Defense competition in Tunisia" }
+    - { n: "~100", l: "participants at Cybermaze v4" }
+  engage_kicker: "Current involvement"
+  engage_link: "All my involvement"
+  engage_cards:
+    - logo: /assets/img/logos/oterihack.jpg
+      name: "OteriHack"
+      period: "juil. 2026 – aujourd'hui"
+      org: "OTERIA's cybersecurity association"
+      role: "Communications Manager &amp; CTF player"
+      text: "Managing the association's social media and event communication, and CTF competitions with the team."
+      links:
+        - { name: "LinkedIn", url: "https://www.linkedin.com/company/91617304/" }
+    - logo: /assets/img/logos/entropx.jpg
+      name: "EntropX"
+      period: "nov. 2025 – aujourd'hui"
+      org: "Cyber magazine of Team Cryptis, University of Limoges"
+      role: "Writer &amp; designer"
+      text: "In-depth articles, cyber news briefs and design of the magazine cover."
+      links:
+        - { name: "My EntropX articles", url: "/en/articles/?tag=entropx", internal: true }
+        - { name: "Read the magazine", url: "https://cutt.ly/entropx_mag" }
+  portfolio: "Portfolio"
+  projects: "Projects"
+  all_projects: "All projects"
+  code_demo: "Code / demo"
+  read_article: "Read the article (in French)"
+  about_kicker: "About"
+  cv: "Download my CV"
+  toc_who: "About me"
+  skills: "Skills"
+  certifications: "Certifications"
+  distinctions: "Awards"
+  toc_engagement: "Involvement"
+  engagement_title: "Student involvement"
+  contact: "Contact"
+  contact_text: "A question about an article, an opportunity in CTI or threat research, or just want to chat: write to me."
+  in_progress: "in progress"
+  linkedin_post: "See the LinkedIn post"
+  no_articles: "No articles yet."
+  all: "All"
+  no_result: "No articles on this topic."

@@ -1,8 +1,16 @@
 # Engagement associatif et activités à côté
 # logo: image dans assets/img/logos/ (optionnel)    links: réseaux sociaux (optionnel)
+# en: version anglaise (optionnel). Un champ absent du bloc « en: » reste affiché en français.
 - period: "juil. 2026 – aujourd'hui"
   title: "Communications Manager & joueur CTF"
   org: "OteriHack (association cybersécurité d'OTERIA)"
+  en:
+    title: "Communications Manager & CTF player"
+    org: "OteriHack (OTERIA's cybersecurity association)"
+    points:
+      - "Managing the association's social media (LinkedIn, Instagram)."
+      - "Writing and publishing announcements and event communications."
+      - "Taking part in many CTF competitions with the team."
   logo: /assets/img/logos/oterihack.jpg
   links:
     - name: LinkedIn
@@ -16,6 +24,13 @@
 - period: "nov. 2025 – aujourd'hui"
   title: "Rédacteur & designer"
   org: "EntropX (magazine cyber)"
+  en:
+    title: "Writer & designer"
+    org: "EntropX (cyber magazine)"
+    points:
+      - "Writing in-depth articles and cyber news briefs."
+      - "Working with the editorial team on proofreading, corrections and the overall consistency of the magazine."
+      - "Designer since February 2026: designing the magazine cover and compiling the issues from the LaTeX articles."
   logo: /assets/img/logos/entropx.jpg
   links:
     - name: LinkedIn
@@ -29,6 +44,13 @@
 - period: "sept. 2023 – août 2025"
   title: "Président (élu en 2024), membre depuis 2023"
   org: "Engineers Spark ISET'COM (club de cybersécurité)"
+  en:
+    title: "President (elected in 2024), member since 2023"
+    org: "Engineers Spark ISET'COM (cybersecurity club)"
+    points:
+      - "Elected president in September 2024, after a year as a member."
+      - "Organized Cybersphere Congress VI (6th edition): 300 participants and the first Attack/Defense competition in Tunisia."
+      - "Organized Cybermaze v4, a national CTF competition with about 100 participants."
   logo: /assets/img/logos/engineers-spark.jpg
   page: /engagement/engineers-spark/
   links:

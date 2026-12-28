@@ -1,14 +1,15 @@
+{%- include i18n.html -%}
 <section class="cta band">
   <div class="container cta-inner">
     <div>
-      <span class="kicker">Contact</span>
-      <h2>Échangeons sur la CTI</h2>
-      <p>Une question sur un article, une opportunité en Cyber Threat Intelligence ou en threat research : n'hésitez pas à me contacter.</p>
+      <span class="kicker">{{ t.contact }}</span>
+      <h2>{{ t.cta_title }}</h2>
+      <p>{{ t.cta_text }}</p>
     </div>
     <div class="actions">
       {% if site.author.linkedin != "" %}<a class="btn btn-primary" href="{{ site.author.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>{% endif %}
-      {% if site.author.email != "" %}<a class="btn btn-ghost" href="mailto:{{ site.author.email }}">E-mail</a>{% endif %}
-      <a class="btn btn-ghost" href="{{ '/feed.xml' | relative_url }}">Flux RSS</a>
+      {% if site.author.email != "" %}<a class="btn btn-ghost" href="mailto:{{ site.author.email }}">{{ t.email }}</a>{% endif %}
+      <a class="btn btn-ghost" href="{{ '/feed.xml' | relative_url }}">{{ t.rss_feed }}</a>
     </div>
   </div>
 </section>

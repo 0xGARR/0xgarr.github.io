@@ -1,0 +1,4 @@
+{%- include i18n.html -%}
+{%- assign _a = include.a -%}
+{%- if _a.badge -%}<span class="rank">{% if lang == "en" and _a.en.badge %}{{ _a.en.badge }}{% else %}{{ _a.badge }}{% endif %}</span>
+{%- else -%}<span class="rank{% if _a.rank == '1er' %} gold{% elsif _a.rank == '2e' %} silver{% elsif _a.rank == '3e' %} bronze{% endif %}">{{ t.ranks[_a.rank] | default: _a.rank }}</span>{%- endif -%}

@@ -1,13 +1,50 @@
 # Tes compétences, regroupées par catégorie
+# en: version anglaise (optionnel). Un champ absent du bloc « en: » reste affiché en français.
 - category: Renseignement & menaces
+  en:
+    category: "Intelligence & threats"
+    items:
+      - "Cyber Threat Intelligence"
+      - "Threat Assessment"
+      - "Threat Management"
+      - "IOC analysis"
+      - "Cyber threat monitoring"
   items: [Cyber Threat Intelligence, Threat Assessment, Threat Management, Analyse d'IOC, Veille cyber]
 - category: Défense & réponse
+  en:
+    category: "Defense & response"
   items: [Incident Response, SOC, Vulnerability Management, OpenCTI]
 - category: Offensif
+  en:
+    category: "Offensive"
+    items:
+      - "Android pentesting"
+      - "Burp Suite"
+      - "Frida"
+      - "Jadx"
+      - "ADB"
+      - "CTF"
   items: [Pentest Android, Burp Suite, Frida, Jadx, ADB, CTF]
 - category: Développement
+  en:
+    category: "Development"
   items: [Python, FastAPI, React, TypeScript, Java, C++]
 - category: Données & infra
+  en:
+    category: "Data & infrastructure"
+    items:
+      - "Elasticsearch"
+      - "Redis"
+      - "Docker Compose"
+      - "Networking"
+      - "Linux"
   items: [Elasticsearch, Redis, Docker Compose, Réseaux, Linux]
 - category: Savoir-être
+  en:
+    category: "Soft skills"
+    items:
+      - "Leadership"
+      - "Communication"
+      - "Project management"
+      - "Teamwork"
   items: [Leadership, Communication, Gestion de projet, Travail en équipe]

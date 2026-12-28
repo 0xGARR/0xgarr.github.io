@@ -1,10 +1,14 @@
 # Ton parcours, du plus récent au plus ancien.
 # type: experience | formation
 # points: liste de ce que tu as fait (optionnel)   stack: outils utilisés (optionnel)
+# en: version anglaise (optionnel). Un champ absent du bloc « en: » reste affiché en français.
 - period: "sept. 2026 – aujourd'hui"
   type: experience
   title: "Analyste Cyber Threat Intelligence (alternance)"
   org: "Worldline · Tours"
+  en:
+    title: "Cyber Threat Intelligence Analyst (work-study)"
+    text: "Cyber Threat Intelligence for the financial sector."
   logo: /assets/img/logos/worldline.png
   links:
     - name: LinkedIn
@@ -15,6 +19,16 @@
   type: experience
   title: "Cyber Security Analyst (stage)"
   org: "KEYSTONE Group · Tunis"
+  en:
+    title: "Cyber Security Analyst (internship)"
+    text: "Design and development of Keystone VEM, a platform for tracking, analyzing and correlating vulnerabilities."
+    points:
+      - "Centralized several public sources: NVD, CISA KEV, Exploit-DB and RSS feeds."
+      - "Built the vulnerability collection, enrichment and correlation pipeline."
+      - "Contributed to vulnerability prioritization and risk tracking."
+      - "Developed the backend API (FastAPI) and the web interface (React, TypeScript)."
+      - "Storage and search with Elasticsearch, caching and processing with Redis, containerized environment with Docker Compose."
+      - "Worked on the software architecture and the integration of the various vulnerability intelligence sources."
   logo: /assets/img/logos/keystone.jpg
   links:
     - name: LinkedIn
@@ -33,6 +47,15 @@
   type: experience
   title: "Stagiaire Vulnerability Operations Center"
   org: "TDS by Nomios · Tunis"
+  en:
+    title: "Vulnerability Operations Center Intern"
+    text: "Penetration testing of Android applications."
+    points:
+      - "Static and dynamic APK analysis: decompilation and code review."
+      - "Reverse engineering with Jadx and runtime instrumentation with Frida."
+      - "Analysis of application network traffic with Burp Suite."
+      - "Exploitation of vulnerabilities related to intents and insecure storage, and root detection bypass."
+      - "Writing detailed security reports and recommendations."
   logo: /assets/img/logos/tds.png
   links:
     - name: LinkedIn
@@ -50,6 +73,12 @@
   type: experience
   title: "Stagiaire Security Operations Center"
   org: "VERMEG · Tunis"
+  en:
+    title: "Security Operations Center Intern"
+    text: "Set up OpenCTI within the SOC."
+    points:
+      - "Deployed OpenCTI and configured workers and connectors for sharing and analyzing threat intelligence."
+      - "First hands-on experience with Cyber Threat Intelligence processes."
   logo: /assets/img/logos/vermeg.png
   links:
     - name: LinkedIn
@@ -64,6 +93,8 @@
   type: formation
   title: "Expert en Cybersécurité (Master, alternance)"
   org: "OTERIA Cyber School"
+  en:
+    title: "Cybersecurity Expert (Master's level, work-study)"
   logo: /assets/img/logos/oteria.png
   links:
     - name: Site web
@@ -74,6 +105,10 @@
   type: formation
   title: "Licence 3 Informatique (double diplomation)"
   org: "Faculté des Sciences & Techniques, Université de Limoges"
+  en:
+    title: "Bachelor's degree in Computer Science, 3rd year (double degree)"
+    org: "Faculty of Science & Technology, University of Limoges"
+    text: "Programming (Java, C++), algorithms, data structures and software design."
   logo: /assets/img/logos/unilim-fst.png
   text: "Programmation (Java, C++), algorithmique, structures de données et conception logicielle."
 
@@ -81,6 +116,9 @@
   type: formation
   title: "Licence STIC, spécialité Sécurité des Réseaux"
   org: "ISET'COM · Tunis"
+  en:
+    title: "Bachelor's degree in ICT, Network Security major"
+    text: "Networks, systems, network administration, infrastructure and application security."
   logo: /assets/img/logos/isetcom.png
   links:
     - name: LinkedIn
@@ -91,4 +129,6 @@
   type: formation
   title: "Baccalauréat Mathématiques"
   org: "Lycée Pilote de Gabès"
+  en:
+    title: "Baccalaureate in Mathematics"
   text: ""

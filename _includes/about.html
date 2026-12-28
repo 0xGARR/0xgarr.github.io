@@ -1,0 +1,125 @@
+{%- include i18n.html -%}
+<section class="band">
+ <div class="container about-head">
+  {% include avatar.html large=true %}
+  <div>
+    <span class="kicker">{{ t.about_kicker }}</span>
+    <h1>{{ site.author.name }}</h1>
+    <p class="lead">{{ t.role | default: site.author.role }}{% if site.author.location != "" %} · {{ site.author.location }}{% endif %}</p>
+    <div class="actions">
+      {% if site.author.cv != "" %}<a class="btn btn-primary" href="{{ site.author.cv | relative_url }}" target="_blank">{{ t.cv }}</a>{% endif %}
+      {% if site.author.linkedin != "" %}<a class="btn btn-ghost" href="{{ site.author.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>{% endif %}
+      <a class="btn btn-ghost" href="#contact">{{ t.contact }}</a>
+    </div>
+  </div>
+ </div>
+</section>
+
+{% assign experiences = site.data.parcours | where: "type", "experience" %}
+{% assign formations = site.data.parcours | where: "type", "formation" %}
+
+<div class="container about-layout">
+  <aside class="about-toc">
+    <a href="#qui-suis-je">{{ t.toc_who }}</a>
+    <a href="#experience">{{ t.experience }}</a>
+    <a href="#formation">{{ t.education }}</a>
+    <a href="#competences">{{ t.skills }}</a>
+    <a href="#certifications">{{ t.certifications }}</a>
+    <a href="#distinctions">{{ t.distinctions }}</a>
+    <a href="#engagement">{{ t.toc_engagement }}</a>
+    <a href="#contact">{{ t.contact }}</a>
+  </aside>
+
+  <div class="about-content">
+    <section id="qui-suis-je" class="about-section">
+      <h2>{{ t.toc_who }}</h2>
+      <div class="prose">{{ bio | markdownify }}</div>
+    </section>
+
+    <section id="experience" class="about-section">
+      <h2>{{ t.experience }}</h2>
+      <ol class="timeline">
+        {% for e in experiences %}{% include timeline-item.html item=e %}{% endfor %}
+      </ol>
+    </section>
+
+    <section id="formation" class="about-section">
+      <h2>{{ t.education }}</h2>
+      <ol class="timeline">
+        {% for e in formations %}{% include timeline-item.html item=e %}{% endfor %}
+      </ol>
+    </section>
+
+    <section id="competences" class="about-section">
+      <h2>{{ t.skills }}</h2>
+      <div class="skills">
+        {% for g in site.data.competences %}
+        {% if lang == "en" %}{% assign L = g.en %}{% else %}{% assign L = nil %}{% endif %}
+        {% assign gitems = L.items | default: g.items %}
+        <div class="skill-group">
+          <h3>{{ L.category | default: g.category }}</h3>
+          <ul class="stack">{% for s in gitems %}<li>{{ s }}</li>{% endfor %}</ul>
+        </div>
+        {% endfor %}
+      </div>
+    </section>
+
+    <section id="certifications" class="about-section">
+      <h2>{{ t.certifications }}</h2>
+      <ul class="simple-list">
+        {% for c in site.data.certifications %}
+        {% if lang == "en" %}{% assign L = c.en %}{% else %}{% assign L = nil %}{% endif %}
+        {% assign ctext = L.text | default: c.text %}
+        <li>
+          <span>
+            {% if c.url != "" %}<a href="{{ c.url }}" target="_blank" rel="noopener">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}{% if c.issuer != "" %} <span class="muted">· {{ c.issuer }}</span>{% endif %}
+            {% if ctext and ctext != "" %}<span class="cert-text">{{ ctext }}</span>{% endif %}
+          </span>
+          <span class="muted">{% if c.status == 'en cours' %}{{ t.in_progress }}{% else %}{% include tr-date.html d=c.year %}{% endif %}</span>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+
+    <section id="distinctions" class="about-section">
+      <h2>{{ t.distinctions }}</h2>
+      <div class="awards">
+        {% for a in site.data.distinctions %}
+        {% if lang == "en" %}{% assign L = a.en %}{% else %}{% assign L = nil %}{% endif %}
+        {% assign aname = L.name | default: a.name %}
+        {% assign aorg = L.org | default: a.org %}
+        {% assign atext = L.text | default: a.text %}
+        <article class="award{% if a.photo %} has-photo{% endif %}">
+          {% if a.photo %}<a class="award-photo" href="{{ a.photo | relative_url }}" target="_blank"><img src="{{ a.photo | relative_url }}" alt="{{ aname }}" loading="lazy"></a>{% endif %}
+          <div class="award-body">
+            {% include rank.html a=a %}
+            <h3>{{ aname }}</h3>
+            {% if aorg or a.date %}<p class="muted">{% if aorg %}{{ aorg }}{% endif %}{% if aorg and a.date %} · {% endif %}{% include tr-date.html d=a.date %}</p>{% endif %}
+            {% if atext %}<p>{{ atext }}</p>{% endif %}
+            {% if a.link %}<a class="text-link" href="{{ a.link }}" target="_blank" rel="noopener">{{ t.linkedin_post }}</a>{% endif %}
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+
+    <section id="engagement" class="about-section">
+      <h2>{{ t.engagement_title }}</h2>
+      <ol class="timeline">
+        {% for g in site.data.engagements %}{% include timeline-item.html item=g %}{% endfor %}
+      </ol>
+    </section>
+
+    <section id="contact" class="about-section">
+      <h2>{{ t.contact }}</h2>
+      <p>{{ t.contact_text }}</p>
+      <div class="contact-links">
+        {% if site.author.email != "" %}<a class="btn btn-primary" href="mailto:{{ site.author.email }}">{{ t.email }}</a>{% endif %}
+        {% if site.author.linkedin != "" %}<a class="btn btn-ghost" href="{{ site.author.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>{% endif %}
+        {% if site.author.github != "" %}<a class="btn btn-ghost" href="{{ site.author.github }}" target="_blank" rel="noopener">GitHub</a>{% endif %}
+        {% if site.author.tryhackme != "" %}<a class="btn btn-ghost" href="{{ site.author.tryhackme }}" target="_blank" rel="noopener">TryHackMe</a>{% endif %}
+        {% if site.author.ctiacademy and site.author.ctiacademy != "" %}<a class="btn btn-ghost" href="{{ site.author.ctiacademy }}" target="_blank" rel="noopener">CTI Academy</a>{% endif %}
+      </div>
+    </section>
+  </div>
+</div>

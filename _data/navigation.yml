@@ -1,6 +1,10 @@
+# Menu du site. Le bloc « en: » donne le libellé et l'adresse de la version anglaise.
 - title: Articles
   url: /articles/
+  en: { title: Articles, url: /en/articles/ }
 - title: Projets
   url: /projets/
+  en: { title: Projects, url: /en/projects/ }
 - title: À propos
   url: /a-propos/
+  en: { title: About, url: /en/about/ }

@@ -1,14 +1,17 @@
+{%- include i18n.html -%}
 <header class="site-header">
   <div class="container header-inner">
-    <a class="logo" href="{{ '/' | relative_url }}"><span class="logo-0x">0x</span>Garr</a>
-    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Ouvrir le menu">
+    <a class="logo" href="{{ t.home_url | relative_url }}"><span class="logo-0x">0x</span>Garr</a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="{{ t.menu_open }}">
     <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span><span></span><span></span></label>
     <nav class="site-nav">
       {% for item in site.data.navigation %}
+        {% if lang == "en" %}{% assign L = item.en %}{% else %}{% assign L = nil %}{% endif %}
+        {% assign iurl = L.url | default: item.url %}
         {% assign active = false %}
-        {% if page.url == item.url %}{% assign active = true %}{% endif %}
-        {% if item.url != '/' %}{% if page.url contains item.url %}{% assign active = true %}{% endif %}{% endif %}
-        <a href="{{ item.url | relative_url }}"{% if active %} class="active" aria-current="page"{% endif %}>{{ item.title }}</a>
+        {% if page.url == iurl %}{% assign active = true %}{% endif %}
+        {% if iurl != '/' %}{% if page.url contains iurl %}{% assign active = true %}{% endif %}{% endif %}
+        <a href="{{ iurl | relative_url }}"{% if active %} class="active" aria-current="page"{% endif %}>{{ L.title | default: item.title }}</a>
       {% endfor %}
     </nav>
   </div>

@@ -1,0 +1,3 @@
+{%- comment -%} Langue de la page (fr par défaut) et textes de l'interface : voir _data/i18n.yml {%- endcomment -%}
+{%- assign lang = page.lang | default: site.lang | default: "fr" -%}
+{%- assign t = site.data.i18n[lang] -%}

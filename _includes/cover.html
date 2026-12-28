@@ -1,8 +1,9 @@
+{%- include i18n.html -%}
 {%- assign p = include.post -%}
 {% if p.entropx %}
 <div class="cover cover-mag">
-  <div class="cover-mag-text"><span>EntropX · {{ p.entropx.rubrique }}</span><strong>N°{{ p.entropx.issue }}</strong><em>{{ p.entropx.period }}</em></div>
-  <img src="{{ p.image | relative_url }}" alt="Couverture EntropX N°{{ p.entropx.issue }}" loading="lazy">
+  <div class="cover-mag-text"><span>EntropX · {{ p.entropx.rubrique }}</span><strong>{{ t.issue }}{{ p.entropx.issue }}</strong><em>{% include tr-date.html d=p.entropx.period %}</em></div>
+  <img src="{{ p.image | relative_url }}" alt="{{ t.cover_alt }}{{ p.entropx.issue }}" loading="lazy">
 </div>
 {% else %}
 <div class="cover">

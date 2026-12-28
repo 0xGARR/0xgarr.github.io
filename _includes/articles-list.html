@@ -1,0 +1,42 @@
+{%- include i18n.html -%}
+{% if site.posts.size == 0 %}<p class="muted">{{ t.no_articles }}</p>{% endif %}
+
+{% if site.tags.size > 0 %}
+<div class="filter" id="filter">
+  <button type="button" class="topic is-active" data-tag="">{{ t.all }}</button>
+  {% assign tags = site.tags | sort %}
+  {% for tg in tags %}<button type="button" class="topic" data-tag="{{ tg[0] }}">#{{ tg[0] }}</button>{% endfor %}
+</div>
+{% endif %}
+
+<div class="card-grid" id="post-grid">
+  {% for post in site.posts %}{% include post-card.html post=post %}{% endfor %}
+</div>
+<p class="muted" id="no-result" hidden>{{ t.no_result }}</p>
+
+<script>
+  // Filtre par sujet (#tag), aussi accessible via /articles/?tag=cti
+  (function () {
+    var buttons = [].slice.call(document.querySelectorAll('#filter .topic'));
+    var cards = [].slice.call(document.querySelectorAll('#post-grid .post-card'));
+    var empty = document.getElementById('no-result');
+    function apply(tag) {
+      var shown = 0;
+      cards.forEach(function (c) {
+        var ok = !tag || c.getAttribute('data-tags').indexOf(' ' + tag + ' ') !== -1;
+        c.hidden = !ok; if (ok) shown++;
+      });
+      buttons.forEach(function (b) { b.classList.toggle('is-active', b.getAttribute('data-tag') === tag); });
+      empty.hidden = shown > 0;
+    }
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var tag = b.getAttribute('data-tag');
+        history.replaceState(null, '', tag ? '?tag=' + encodeURIComponent(tag) : location.pathname);
+        apply(tag);
+      });
+    });
+    var initial = new URLSearchParams(location.search).get('tag') || '';
+    if (initial) apply(initial);
+  })();
+</script>

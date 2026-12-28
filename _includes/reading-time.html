@@ -1,3 +1,4 @@
+{%- include i18n.html -%}
 {%- assign words = include.content | strip_html | number_of_words -%}
 {%- assign minutes = words | plus: 199 | divided_by: 200 -%}
-{{- minutes }} min de lecture
+{{- minutes }} {{ t.min_read -}}

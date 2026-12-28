@@ -1,5 +1,6 @@
 # Podiums CTF et hackathons, du plus récent au plus ancien.
 # rank (ou badge pour une participation), name, home (true = affiché sur l'accueil, 4 max), org, date, text, photo (assets/img/ctf/), link (post LinkedIn)
+# en: version anglaise (optionnel). Un champ absent du bloc « en: » reste affiché en français.
 - rank: "2e"
   name: "Hexagone CTF"
   home: true
@@ -8,12 +9,17 @@
   text: "Équipe OteriHack 2 (OteriHack), 2e sur 21 équipes, 30 challenges résolus."
   photo: /assets/img/ctf/Hexagone2.jpg
   link: "https://www.linkedin.com/posts/mohamedadembenhammadi_ctf-cybersecurity-oterihack-ugcPost-7525513124972576768-ZK9z/"
+  en:
+    text: "Team OteriHack 2 (OteriHack), 2nd out of 21 teams, 30 challenges solved."
 - badge: "Participation"
   name: "DefHack 2026"
   org: "Exercice de gestion de crise cyber, OTERIA"
   date: "oct. 2026"
   text: "Exercice porté par le Commandement de la cyberdéfense (COMCYBER), la DGSE et la DGA : mise en pratique de compétences cyber, gestion de crise, travail en équipe et prise de décision sous pression."
   link: "https://www.linkedin.com/posts/mohamedadembenhammadi_defhack2026-cybersecurity-cyberdefense-ugcPost-7516797408354418689-4hcd/"
+  en:
+    org: "Cyber crisis management exercise, OTERIA"
+    text: "Exercise run by the French Cyber Defence Command (COMCYBER), the DGSE and the DGA: putting cyber skills into practice, crisis management, teamwork and decision-making under pressure."
 - rank: "1er"
   name: "CTF d'initiation"
   home: true
@@ -22,6 +28,10 @@
   text: "En solo, 1er du classement avec 2 160 points (2e : 1 285 points)."
   photo: /assets/img/ctf/Limoges.jpg
   link: "https://www.linkedin.com/posts/mohamedadembenhammadi_ctf-cybersecurity-cryptis-share-7375844483613085696-V991/"
+  en:
+    name: "Introductory CTF"
+    org: "Team Cryptis, University of Limoges"
+    text: "Solo, 1st in the ranking with 2,160 points (2nd: 1,285 points)."
 - rank: "2e"
   name: "CyberTek CTF"
   org: "Securinets Tek-Up"
@@ -29,6 +39,8 @@
   text: "Avec mon équipe 0x69, 2e du classement."
   photo: /assets/img/ctf/CyberTek2.jpg
   link: "https://www.linkedin.com/posts/mohamedadembenhammadi_cybersecurity-ctf-ugcPost-7325955265306968064-bm-4/"
+  en:
+    text: "With my team 0x69, 2nd in the ranking."
 - rank: "1er"
   name: "Darkest Hour CTF (Valentines Edition)"
   home: true
@@ -37,6 +49,8 @@
   text: "Avec mon équipe 0x69, 1er du classement."
   photo: /assets/img/ctf/DarkestHour.jpg
   link: "https://www.linkedin.com/posts/mohamedadembenhammadi_ctf-cybersecurity-ugcPost-7297269846768046081-Ssum/"
+  en:
+    text: "With my team 0x69, 1st in the ranking."
 - rank: "1er"
   name: "Med Guard 360 : Hack the Cure (hackathon)"
   home: true
@@ -45,6 +59,9 @@
   text: "Avec l'équipe 0x69 : conception en 8 h de l'infrastructure réseau sécurisée d'un hôpital."
   photo: /assets/img/ctf/MedGuard.jpg
   link: "https://www.linkedin.com/posts/mohamedadembenhammadi_hackthecure-cybersecurity-ugcPost-7269419700290301952-gzMt/"
+  en:
+    name: "Med Guard 360: Hack the Cure (hackathon)"
+    text: "With team 0x69: designed the secure network infrastructure of a hospital in 8 hours."
 - rank: "3e"
   name: "CyberSpark CTF"
   org: "Engineers Spark ISET'COM"
@@ -52,6 +69,8 @@
   text: "Avec mon équipe 0x69, 3e du classement."
   photo: /assets/img/ctf/CyberSparkCTF.jpg
   link: "https://www.linkedin.com/posts/mohamedadembenhammadi_cybersecurity-ctf-ugcPost-7195375604773408768-1ikI/"
+  en:
+    text: "With my team 0x69, 3rd in the ranking."
 - rank: "3e"
   name: "CyberTek CTF"
   org: "Securinets Tek-Up"
@@ -59,6 +78,8 @@
   text: "Avec mon équipe 0x69, 3e du classement."
   photo: /assets/img/ctf/CyberTek.jpg
   link: "https://www.linkedin.com/posts/mohamedadembenhammadi_cybersecurity-ctf-ugcPost-7193216490936893440-umsm/"
+  en:
+    text: "With my team 0x69, 3rd in the ranking."
 - rank: "1er"
   name: "Beginner Friendly CTF (SecuriCon)"
   org: "Securinets ISI"
@@ -66,6 +87,8 @@
   text: "Avec mon équipe 0x69, 1er du classement."
   photo: /assets/img/ctf/Securicon.jpg
   link: "https://www.linkedin.com/posts/mohamedadembenhammadi_cybersecurity-securicon-ctf-share-7188110128116572160-3EbO/"
+  en:
+    text: "With my team 0x69, 1st in the ranking."
 - rank: "1er"
   name: "COD3_R3D: The W0rm Era (Bug Bounty)"
   org: "Securinets ISI × Securinets SMU"
@@ -73,6 +96,9 @@
   text: "Avec l'équipe YES_W3_C4N : recherche de vulnérabilités web et API, et rédaction d'un rapport détaillé avec les failles trouvées et leur exploitation."
   photo: /assets/img/ctf/BugBounty.jpg
   link: "https://www.linkedin.com/posts/mohamedadembenhammadi_bugbounty-cybersecurity-share-7170420123869130752-M6BS/"
+  en:
+    name: "COD3_R3D: The W0rm Era (Bug Bounty)"
+    text: "With team YES_W3_C4N: hunting web and API vulnerabilities, and writing a detailed report on the flaws found and how to exploit them."
 - rank: "3e"
   name: "SparkCTF"
   org: "Engineers Spark ISET'COM"
@@ -80,6 +106,8 @@
   text: "Avec mon équipe 0x69, 3e du classement."
   photo: /assets/img/ctf/SparkCTF.jpg
   link: "https://www.linkedin.com/posts/mohamedadembenhammadi_ctf-cybersecurity-share-7165651792410697729-Q99H/"
+  en:
+    text: "With my team 0x69, 3rd in the ranking."
 - rank: "1er"
   name: "IoT Security Challenges (CyberCamp)"
   org: "Securinets INSAT"
@@ -87,6 +115,8 @@
   text: "Avec mon équipe, 1er des challenges de sécurité IoT."
   photo: /assets/img/ctf/Iot.jpg
   link: "https://www.linkedin.com/posts/mohamedadembenhammadi_cybersecurity-iotsecurity-capturetheflag-share-7137166604995313664-OJXg/"
+  en:
+    text: "With my team, 1st in the IoT security challenges."
 - rank: "3e"
   name: "Mini CTF"
   org: "Engineers Spark ISET'COM"
@@ -94,3 +124,5 @@
   text: "Premier CTF, premier podium : 3e avec l'équipe H4CK_COM."
   photo: /assets/img/ctf/Minictf.jpg
   link: "https://www.linkedin.com/posts/mohamedadembenhammadi_ctf-cybersecurity-learningopportunities-ugcPost-7124883557361016832-an1w/"
+  en:
+    text: "First CTF, first podium: 3rd with team H4CK_COM."

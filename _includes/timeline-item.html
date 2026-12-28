@@ -1,18 +1,21 @@
+{%- include i18n.html -%}
 {%- assign e = include.item -%}
+{%- if lang == "en" -%}{%- assign L = e.en -%}{%- else -%}{%- assign L = nil -%}{%- endif -%}
+{%- assign eorg = L.org | default: e.org -%}
 <li class="timeline-item">
-  <p class="timeline-period">{{ e.period }}</p>
+  <p class="timeline-period">{% include tr-date.html d=e.period %}</p>
   <div>
     <div class="timeline-head">
-      {% if e.logo %}<img class="org-logo" src="{{ e.logo | relative_url }}" alt="Logo {{ e.org }}" loading="lazy">{% endif %}
+      {% if e.logo %}<img class="org-logo" src="{{ e.logo | relative_url }}" alt="Logo {{ eorg }}" loading="lazy">{% endif %}
       <div>
-        <h3>{{ e.title }}</h3>
-        <p class="timeline-org">{{ e.org }}</p>
+        <h3>{{ L.title | default: e.title }}</h3>
+        <p class="timeline-org">{{ eorg }}</p>
       </div>
     </div>
-    {% if e.text and e.text != "" %}<p>{{ e.text }}</p>{% endif %}
-    {% if e.points %}<ul>{% for pt in e.points %}<li>{{ pt }}</li>{% endfor %}</ul>{% endif %}
-    {% if e.stack %}<ul class="stack">{% for t in e.stack %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
-    {% if e.page %}<p class="detail-link"><a class="btn btn-primary" href="{{ e.page | relative_url }}">Voir le détail</a></p>{% endif %}
-    {% if e.links %}<p class="org-links">{% for l in e.links %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.name }}</a>{% endfor %}</p>{% endif %}
+    {% assign etext = L.text | default: e.text %}{% if etext and etext != "" %}<p>{{ etext }}</p>{% endif %}
+    {% assign epoints = L.points | default: e.points %}{% if epoints %}<ul>{% for pt in epoints %}<li>{{ pt }}</li>{% endfor %}</ul>{% endif %}
+    {% if e.stack %}<ul class="stack">{% for s in e.stack %}<li>{{ s }}</li>{% endfor %}</ul>{% endif %}
+    {% if e.page %}<p class="detail-link"><a class="btn btn-primary" href="{{ t.prefix | append: e.page | relative_url }}">{{ t.see_details }}</a></p>{% endif %}
+    {% if e.links %}<p class="org-links">{% for l in e.links %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ t.link_names[l.name] | default: l.name }}</a>{% endfor %}</p>{% endif %}
   </div>
 </li>

@@ -1,0 +1,14 @@
+---
+layout: page
+title: Projects
+lang: en
+ref: projects
+eyebrow: Portfolio
+intro: "Tools, analyses and projects in Cyber Threat Intelligence, vulnerability management and offensive security."
+permalink: /en/projects/
+description: "Projects by Mohamed Adem BenHammadi in Cyber Threat Intelligence, vulnerability management and offensive security."
+noindex: true
+---
+<div class="project-grid">
+  {% for p in site.data.projets %}{% include project.html project=p %}{% endfor %}
+</div>

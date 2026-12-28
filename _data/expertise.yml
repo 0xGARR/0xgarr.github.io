@@ -1,7 +1,16 @@
 # Les 3 domaines affichés sur l'accueil
+# en: version anglaise (optionnel). Un champ absent du bloc « en: » reste affiché en français.
 - title: Cyber Threat Intelligence
+  en:
+    text: "Monitoring, indicator of compromise analysis and understanding adversaries, applied to the financial sector."
   text: "Veille, analyse d'indicateurs de compromission et compréhension des adversaires, appliquées au secteur financier."
 - title: Gestion des vulnérabilités
+  en:
+    title: "Vulnerability management"
+    text: "Collecting, correlating and prioritizing vulnerabilities from sources such as NVD, CISA KEV or Exploit-DB."
   text: "Collecter, corréler et prioriser les vulnérabilités à partir de sources comme NVD, CISA KEV ou Exploit-DB."
 - title: Sécurité offensive & CTF
+  en:
+    title: "Offensive security & CTF"
+    text: "Android application pentesting, eJPT certification, several CTF podiums and organizing competitions."
   text: "Pentest d'applications Android, certification eJPT, plusieurs podiums en CTF et organisation de compétitions."
