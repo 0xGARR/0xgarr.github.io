@@ -2,7 +2,7 @@
 {%- comment -%} Affiche une période écrite en français ; en anglais, traduit les mois et « aujourd'hui ». {%- endcomment -%}
 {%- assign _d = include.d | default: "" -%}
 {%- if lang == "en" -%}
-{%- assign _d = _d | replace: "janvier", "January" | replace: "février", "February" | replace: "mars", "March" | replace: "avril", "April" | replace: "mai", "May" | replace: "juin", "June" | replace: "juillet", "July" | replace: "août", "August" | replace: "septembre", "September" | replace: "octobre", "October" | replace: "novembre", "November" | replace: "décembre", "December" -%}
+{%- assign _d = _d | replace: "janvier", "Jan" | replace: "février", "Feb" | replace: "mars", "Mar" | replace: "avril", "Apr" | replace: "mai", "May" | replace: "juin", "Jun" | replace: "juillet", "Jul" | replace: "août", "Aug" | replace: "septembre", "Sep" | replace: "octobre", "Oct" | replace: "novembre", "Nov" | replace: "décembre", "Dec" -%}
 {%- assign _d = _d | replace: "janv.", "Jan" | replace: "févr.", "Feb" | replace: "avr.", "Apr" | replace: "juil.", "Jul" | replace: "sept.", "Sep" | replace: "oct.", "Oct" | replace: "nov.", "Nov" | replace: "déc.", "Dec" | replace: "aujourd'hui", "present" -%}
 {%- endif -%}
 {{- _d -}}
