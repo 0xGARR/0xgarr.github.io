@@ -1,0 +1,19 @@
+{%- comment -%}
+  Trouve la même page dans l'autre langue (pages reliées par le même « ref » dans leur en-tête).
+  alt_fr / alt_en : adresses du bouton FR | EN. has_alt : vraie paire FR/EN (pour Google).
+{%- endcomment -%}
+{%- include i18n.html -%}
+{%- assign alt_fr = nil -%}{%- assign alt_en = nil -%}{%- assign has_alt = false -%}
+{%- if page.ref -%}
+  {%- for pg in site.pages -%}
+    {%- if pg.ref == page.ref -%}{%- if pg.lang == "en" -%}{%- assign alt_en = pg.url -%}{%- else -%}{%- assign alt_fr = pg.url -%}{%- endif -%}{%- endif -%}
+  {%- endfor -%}
+  {%- if alt_fr and alt_en -%}{%- assign has_alt = true -%}{%- endif -%}
+{%- endif -%}
+{%- if lang == "en" -%}
+  {%- assign alt_en = page.url -%}
+  {%- if alt_fr == nil -%}{%- assign alt_fr = "/" -%}{%- endif -%}
+{%- else -%}
+  {%- assign alt_fr = page.url -%}
+  {%- if alt_en == nil -%}{%- if page.collection == "posts" -%}{%- assign alt_en = "/en/articles/" -%}{%- else -%}{%- assign alt_en = "/en/" -%}{%- endif -%}{%- endif -%}
+{%- endif -%}

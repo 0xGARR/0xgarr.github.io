@@ -13,6 +13,11 @@
         {% if iurl != '/' %}{% if page.url contains iurl %}{% assign active = true %}{% endif %}{% endif %}
         <a href="{{ iurl | relative_url }}"{% if active %} class="active" aria-current="page"{% endif %}>{{ L.title | default: item.title }}</a>
       {% endfor %}
+      {% include lang-alt.html %}
+      <span class="lang-switch">
+        <a href="{{ alt_fr | relative_url }}" hreflang="fr" lang="fr" aria-label="Version française"{% if lang != "en" %} class="is-current" aria-current="true"{% endif %}>FR</a>
+        <a href="{{ alt_en | relative_url }}" hreflang="en" lang="en" aria-label="English version"{% if lang == "en" %} class="is-current" aria-current="true"{% endif %}>EN</a>
+      </span>
     </nav>
   </div>
 </header>
