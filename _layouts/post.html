@@ -5,14 +5,14 @@ layout: default
 <header class="post-hero band">
   <div class="container">
     <div class="inner">
-      <nav class="breadcrumb"><a href="{{ '/' | relative_url }}">Accueil</a> / <a href="{{ '/articles/' | relative_url }}">Articles</a></nav>
+      <nav class="breadcrumb"><a href="{{ t.home_url | relative_url }}">{{ t.home }}</a> / <a href="{{ t.articles_url | relative_url }}">Articles</a></nav>
       {% if page.categories.size > 0 or page.entropx %}<div class="chips">{% if page.entropx %}<span class="chip chip-mag">EntropX · N°{{ page.entropx.issue }}</span>{% endif %}{% for c in page.categories %}<span class="chip">{{ c }}</span>{% endfor %}</div>{% endif %}
       <h1>{{ page.title }}</h1>
       {% if page.description %}<p class="standfirst">{{ page.description }}</p>{% endif %}
       <div class="post-meta">
-        <span>Par {{ site.author.name }}</span>
+        <span>{{ t.by }} {{ site.author.name }}</span>
         <span class="dot">·</span>
-        {% if page.entropx %}<span>EntropX N°{{ page.entropx.issue }} · {{ page.entropx.period }}</span>{% else %}<time datetime="{{ page.date | date_to_xmlschema }}">{% include date-fr.html date=page.date %}</time>{% endif %}
+        {% if page.entropx %}<span>EntropX N°{{ page.entropx.issue }} · {{ page.entropx.period }}</span>{% else %}<time datetime="{{ page.date | date_to_xmlschema }}">{% include date.html date=page.date %}</time>{% endif %}
         <span class="dot">·</span>
         <span>{% include reading-time.html content=content %}</span>
       </div>
@@ -36,7 +36,7 @@ layout: default
 
     {% if page.takeaways %}
     <aside class="takeaways">
-      <h2>Points clés</h2>
+      <h2>{{ t.takeaways }}</h2>
       <ul>{% for t in page.takeaways %}<li>{{ t | markdownify | remove: "<p>" | remove: "</p>" }}</li>{% endfor %}</ul>
     </aside>
     {% endif %}
@@ -49,15 +49,15 @@ layout: default
       {% include avatar.html %}
       <div>
         <p class="author-box-name">{{ site.author.name }}</p>
-        <p class="muted">{{ site.author.role }}</p>
-        <a class="text-link" href="{{ '/a-propos/' | relative_url }}">Parcours & contact</a>
+        <p class="muted">{{ t.role | default: site.author.role }}</p>
+        <a class="text-link" href="{{ t.about_url | relative_url }}">{{ t.background_contact }}</a>
       </div>
     </aside>
   </article>
 
   <aside class="post-aside">
     <nav class="toc" id="toc" hidden>
-      <p>Sommaire</p>
+      <p>{{ t.toc }}</p>
       <ol></ol>
     </nav>
   </aside>
@@ -66,7 +66,7 @@ layout: default
 {% assign others = site.posts | where_exp: "p", "p.url != page.url" %}
 {% if others.size > 0 %}
 <section class="section container">
-  <div class="section-head"><div><span class="kicker">À lire aussi</span><h2>Autres articles</h2></div></div>
+  <div class="section-head"><div><span class="kicker">{{ t.also_read }}</span><h2>{{ t.other_articles }}</h2></div></div>
   <div class="card-grid">
     {% for post in others limit: 3 %}{% include post-card.html post=post %}{% endfor %}
   </div>

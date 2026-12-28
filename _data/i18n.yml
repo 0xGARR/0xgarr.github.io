@@ -87,6 +87,13 @@ fr:
   no_articles: "Aucun article pour le moment."
   all: "Tous"
   no_result: "Aucun article pour ce sujet."
+  # Page d'un article
+  home: "Accueil"
+  by: "Par"
+  takeaways: "Points clés"
+  toc: "Sommaire"
+  also_read: "À lire aussi"
+  other_articles: "Autres articles"
 
 en:
   prefix: "/en"
@@ -180,3 +187,9 @@ en:
   no_articles: "No articles yet."
   all: "All"
   no_result: "No articles on this topic."
+  home: "Home"
+  by: "By"
+  takeaways: "Key takeaways"
+  toc: "Contents"
+  also_read: "Read next"
+  other_articles: "Other articles"

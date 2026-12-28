@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% seo %}
   {% if page.noindex %}<meta name="robots" content="noindex">{% endif %}
-  {% include lang-alt.html %}{% if has_alt %}<link rel="alternate" hreflang="fr" href="{{ alt_fr | absolute_url }}">
+  {% include lang-alt.html %}{% if has_alt and page.noindex != true %}<link rel="alternate" hreflang="fr" href="{{ alt_fr | absolute_url }}">
   <link rel="alternate" hreflang="en" href="{{ alt_en | absolute_url }}">
   <link rel="alternate" hreflang="x-default" href="{{ alt_fr | absolute_url }}">{% endif %}
   <link rel="preconnect" href="https://fonts.googleapis.com">
