@@ -14,7 +14,7 @@ permalink: /en/preview/cti-academy-review/
 noindex: true
 ---
 {% comment %} PREVIEW: hidden page (not listed, not in the RSS feed, not indexed by Google). {% endcomment %}
-> **Transparency:** someone from the CTI Academy team offered me free premium access to test the platform. This review is not sponsored, and everything in it is my own opinion.
+> **Transparency:** the CTI Academy team offered me free premium access to test the platform. This review is not sponsored, and everything in it is my own opinion.
 
 I work in Cyber Threat Intelligence, and for a while I had been looking for a platform that teaches CTI the way it is actually practiced. Most courses I came across give the definition of CTI, the intelligence lifecycle, a few models, the dark web and threat actors, and stop there. That is a start, but CTI is much deeper and much broader than that.
 
