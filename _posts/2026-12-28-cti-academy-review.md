@@ -5,15 +5,15 @@ lang: en
 ref: cti-academy-review
 date: 2026-12-28
 categories: [CTI, Review]
+tags: [cti]
+cover_text: "CTI Academy"
 description: "CTI Academy is a hands-on platform for learning Cyber Threat Intelligence. Here is what I liked, what could be better, and who it is for."
 takeaways:
   - "CTI Academy focuses on what most CTI courses skip: practice, through missions, simulated underground forums and daily simulators."
   - "The free Cyber Threat Intelligence path is realistic and mature, but it assumes you already have the cybersecurity and networking basics."
   - "The main limit: some missions require the lab VPN, free for 30 minutes a day and unlimited only with a premium subscription."
-permalink: /en/preview/cti-academy-review/
-noindex: true
+permalink: /en/articles/2026/cti-academy-review/
 ---
-{% comment %} PREVIEW: hidden page (not listed, not in the RSS feed, not indexed by Google). {% endcomment %}
 > **Transparency:** the CTI Academy team offered me free premium access to test the platform. This review is not sponsored, and everything in it is my own opinion.
 
 I work in Cyber Threat Intelligence, and for a while I had been looking for a platform that teaches CTI the way it is actually practiced. Most courses I came across give the definition of CTI, the intelligence lifecycle, a few models, the dark web and threat actors, and stop there. That is a start, but CTI is much deeper and much broader than that.

@@ -1,5 +1,6 @@
 {%- include i18n.html -%}
-{% if site.posts.size == 0 %}<p class="muted">{{ t.no_articles }}</p>{% endif %}
+{%- include lang-posts.html -%}
+{% if lang_posts.size == 0 %}<p class="muted">{{ t.no_articles }}</p>{% endif %}
 
 {% if site.tags.size > 0 %}
 <div class="filter" id="filter">
@@ -10,7 +11,7 @@
 {% endif %}
 
 <div class="card-grid" id="post-grid">
-  {% for post in site.posts %}{% include post-card.html post=post %}{% endfor %}
+  {% for post in lang_posts %}{% include post-card.html post=post %}{% endfor %}
 </div>
 <p class="muted" id="no-result" hidden>{{ t.no_result }}</p>
 

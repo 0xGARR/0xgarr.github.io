@@ -63,7 +63,8 @@ layout: default
   </aside>
 </div>
 
-{% assign others = site.posts | where_exp: "p", "p.url != page.url" %}
+{% include lang-posts.html %}
+{% assign others = lang_posts | where_exp: "p", "p.url != page.url" %}
 {% if others.size > 0 %}
 <section class="section container">
   <div class="section-head"><div><span class="kicker">{{ t.also_read }}</span><h2>{{ t.other_articles }}</h2></div></div>

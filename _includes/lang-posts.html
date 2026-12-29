@@ -1,0 +1,21 @@
+{%- comment -%}
+  Articles à afficher selon la langue de la page (résultat : lang_posts).
+  FR : tous les articles sauf ceux en anglais.
+  EN : les articles en anglais + les articles français qui n'ont pas (encore) de traduction
+       (un article et sa traduction sont reliés par le même « ref » dans leur en-tête).
+{%- endcomment -%}
+{%- include i18n.html -%}
+{%- assign lang_posts = "" | split: "" -%}
+{%- for lp in site.posts -%}
+  {%- if lang == "en" -%}
+    {%- if lp.lang == "en" -%}
+      {%- assign lang_posts = lang_posts | push: lp -%}
+    {%- else -%}
+      {%- assign lp_twin = false -%}
+      {%- if lp.ref -%}{%- for lq in site.posts -%}{%- if lq.ref == lp.ref and lq.lang == "en" -%}{%- assign lp_twin = true -%}{%- endif -%}{%- endfor -%}{%- endif -%}
+      {%- unless lp_twin -%}{%- assign lang_posts = lang_posts | push: lp -%}{%- endunless -%}
+    {%- endif -%}
+  {%- else -%}
+    {%- if lp.lang != "en" -%}{%- assign lang_posts = lang_posts | push: lp -%}{%- endif -%}
+  {%- endif -%}
+{%- endfor -%}

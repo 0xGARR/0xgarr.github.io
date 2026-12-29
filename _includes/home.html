@@ -61,8 +61,9 @@
 </section>
 {% endif %}
 
-{% if site.posts.size > 0 %}
-{% assign latest = site.posts.first %}
+{% include lang-posts.html %}
+{% if lang_posts.size > 0 %}
+{% assign latest = lang_posts.first %}
 {% assign now_s = site.time | date: '%s' | plus: 0 %}
 {% assign post_s = latest.date | date: '%s' | plus: 0 %}
 {% assign age = now_s | minus: post_s %}
@@ -88,9 +89,9 @@
     </div>
   </a>
 
-  {% if site.posts.size > 1 %}
+  {% if lang_posts.size > 1 %}
   <ul class="compact-list">
-    {% for post in site.posts offset: 1 limit: 4 %}
+    {% for post in lang_posts offset: 1 limit: 4 %}
     <li>
       <a href="{{ post.url | relative_url }}">
         <time datetime="{{ post.date | date_to_xmlschema }}">{% include date.html date=post.date %}</time>
